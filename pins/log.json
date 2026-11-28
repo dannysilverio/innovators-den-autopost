@@ -217,124 +217,8 @@
       "reason": "no real photo on the story (only the Den logo); pin once a Nikka photo is added to the story"
     },
     {
-      "slug": "carson-benge-mets-first-20-20-rookie-season",
-      "reason": "sports results"
-    },
-    {
-      "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
-      "reason": "lawsuit and legal news"
-    },
-    {
-      "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
-      "reason": "sports, single-night event already over"
-    },
-    {
-      "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
-      "reason": "health news"
-    },
-    {
-      "slug": "angies-got-a-tape-tupac-30-years",
-      "reason": "celebrity news and criminal case coverage"
-    },
-    {
-      "slug": "brewers-misiorowski-awards-week-blueprint",
-      "reason": "sports results and awards"
-    },
-    {
-      "slug": "chatgpt-business-hub-claim-your-business-profile",
-      "reason": "tech and AI news"
-    },
-    {
-      "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
-      "reason": "awards night already over"
-    },
-    {
-      "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
-      "reason": "sports news"
-    },
-    {
-      "slug": "david-bednar-yankees-qualifying-offer-decision",
-      "reason": "sports news"
-    },
-    {
-      "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
-      "reason": "sports news"
-    },
-    {
-      "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
-      "reason": "breaking education news, no fitting board"
-    },
-    {
-      "slug": "faa-ground-stop-flight-canceled-refund-rights",
-      "reason": "breaking news (FAA ground stop)"
-    },
-    {
-      "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
-      "reason": "finance and markets"
-    },
-    {
-      "slug": "kandinsky-betonte-ecken-christies-auction",
-      "reason": "single-night auction news (Christie's sale Nov 17), dated after the sale"
-    },
-    {
-      "slug": "best-states-to-move-to-from-new-york",
-      "reason": "finance (cost of living and taxes)"
-    },
-    {
-      "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
-      "reason": "music and celebrity news"
-    },
-    {
-      "slug": "giants-in-first-jets-in-last-where-new",
-      "reason": "sports results"
-    },
-    {
-      "slug": "nba-viewership-is-up-not-down-what",
-      "reason": "sports news"
-    },
-    {
-      "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
-      "reason": "sports news"
-    },
-    {
-      "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
-      "reason": "sports results"
-    },
-    {
-      "slug": "the-eye-poke-nobody-called-gane-keeps",
-      "reason": "sports results"
-    },
-    {
-      "slug": "top-10-hookah-lounges-in-atlanta-inside",
-      "reason": "hookah guide outside NYC, no fitting board"
-    },
-    {
-      "slug": "top-10-hookah-lounges-in-los-angeles-skip",
-      "reason": "hookah guide outside NYC, no fitting board"
-    },
-    {
-      "slug": "top-10-hookah-lounges-in-chicago-the-windy",
-      "reason": "hookah guide outside NYC, no fitting board"
-    },
-    {
-      "slug": "top-10-hookah-lounges-in-miami-less-bottle",
-      "reason": "hookah guide outside NYC, no fitting board"
-    },
-    {
-      "slug": "small-business-saturday-2026-holiday-playbook",
-      "reason": "business and retail news, no fitting board"
-    },
-    {
       "slug": "gta-6-release-date-and-the-new-zelda",
       "reason": "tech and gaming release news, AI illustration, no fitting board"
-    },
-    {
-      "slug": "three-supplements-are-all-over-your-feed-only",
-      "reason": "health study / supplements, not evergreen visual"
-    },
-    {
-      "slug": "equifax-sent-lenders-the-wrong-credit-scores",
-      "reason": "legal and finance news (settlement)"
     },
     {
       "slug": "the-hottest-table-in-new-york-after-10",
@@ -343,14 +227,6 @@
     {
       "slug": "i-love-paraguay-the-family-table-that-brought",
       "reason": "no real photo (hero image i-love-paraguay-sunnyside-queens-paraguayan-restaurant.jpg returns 404 on the site; story is evergreen Food & Wine for NYC Food and Drink, re-pin once the photo is fixed)"
-    },
-    {
-      "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
-      "reason": "sports and finance news"
-    },
-    {
-      "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
-      "reason": "sports, single-night game preview"
     },
     {
       "slug": "the-lox-longevity-jadakiss-styles-p-sheek-louch",
@@ -403,30 +279,196 @@
     {
       "slug": "free-museum-days-and-nights-nyc",
       "reason": "no real photo (hero is an AI illustration; story is evergreen Art for NYC Art and Culture, re-pin once a real photo is added)"
+    }
+  ],
+  "pending_boards": {
+    "Guides and Best Lists": "guides-and-best-lists"
+  },
+  "backlog": [
+    {
+      "slug": "carson-benge-mets-first-20-20-rookie-season",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "lawsuit and legal news"
+    },
+    {
+      "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports, single-night event already over"
+    },
+    {
+      "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "health news"
+    },
+    {
+      "slug": "angies-got-a-tape-tupac-30-years",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity news and criminal case coverage"
+    },
+    {
+      "slug": "brewers-misiorowski-awards-week-blueprint",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results and awards"
+    },
+    {
+      "slug": "chatgpt-business-hub-claim-your-business-profile",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "tech and AI news"
+    },
+    {
+      "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "awards night already over"
+    },
+    {
+      "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "david-bednar-yankees-qualifying-offer-decision",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "breaking education news, no fitting board"
+    },
+    {
+      "slug": "faa-ground-stop-flight-canceled-refund-rights",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "breaking news (FAA ground stop)"
+    },
+    {
+      "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "finance and markets"
+    },
+    {
+      "slug": "kandinsky-betonte-ecken-christies-auction",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "single-night auction news (Christie's sale Nov 17), dated after the sale"
+    },
+    {
+      "slug": "best-states-to-move-to-from-new-york",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "finance (cost of living and taxes)"
+    },
+    {
+      "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "music and celebrity news"
+    },
+    {
+      "slug": "giants-in-first-jets-in-last-where-new",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "nba-viewership-is-up-not-down-what",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "the-eye-poke-nobody-called-gane-keeps",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-atlanta-inside",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-los-angeles-skip",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-chicago-the-windy",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-miami-less-bottle",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "small-business-saturday-2026-holiday-playbook",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "business and retail news, no fitting board"
+    },
+    {
+      "slug": "three-supplements-are-all-over-your-feed-only",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "health study / supplements, not evergreen visual"
+    },
+    {
+      "slug": "equifax-sent-lenders-the-wrong-credit-scores",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "legal and finance news (settlement)"
+    },
+    {
+      "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports and finance news"
+    },
+    {
+      "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports, single-night game preview"
     },
     {
       "slug": "best-hookah-lounges-houston-midtown-galleria-sugar-land",
-      "reason": "no fitting board (Houston ranking, boards are NYC-focused)"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Houston ranking, boards are NYC-focused)"
     },
     {
       "slug": "best-hookah-lounges-dallas-fort-worth-irving-richardson",
-      "reason": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused)"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused)"
     },
     {
       "slug": "best-hookah-lounges-connecticut-new-haven-hartford-stamford",
-      "reason": "no fitting board (Connecticut ranking, boards are NYC-focused)"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Connecticut ranking, boards are NYC-focused)"
     },
     {
       "slug": "best-hookah-lounges-north-jersey-paterson-clifton-newark",
-      "reason": "no fitting board (North Jersey ranking, boards are NYC-focused)"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (North Jersey ranking, boards are NYC-focused)"
     },
     {
       "slug": "who-is-lucy-vives-age-hometown-biggest-songs",
-      "reason": "celebrity music profile, not a ranking"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity music profile, not a ranking"
     },
     {
       "slug": "who-is-bulin-47-age-hometown-biggest-songs",
-      "reason": "celebrity music profile, not a ranking"
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity music profile, not a ranking"
     }
   ]
 }
