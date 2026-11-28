@@ -5509,5 +5509,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-11-28",
+  "posted_at": "2026-11-28T16:12-05:00",
+  "mode": "original",
+  "run_id": "20261128-2109-46189836029",
+  "story_id": "den-original-6dd2b213-95fc-44d9-9974-6882a7b1e56a",
+  "topic": "Travel",
+  "title": "California Earthquake Today: 5.0 Hits Off Manhattan Beach, What to Know If You're Flying to LAX",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18155411515536322"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18122825807061789"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18106876202565862",
+     "18137560294746675"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A47nwoYttZItmqwLDYjK6jp\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18115618322178256"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "aHFuXqu_dso",
+    "privacy": "public"
+   }
+  }
  }
 ]
