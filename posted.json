@@ -5551,5 +5551,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-11-29",
+  "posted_at": "2026-11-29T09:05-05:00",
+  "mode": "original",
+  "run_id": "20261129-1403-46270414791",
+  "story_id": "den-original-919a863c-7d9a-5664-ae59-667e234f1531",
+  "topic": "Music",
+  "title": "Who Is Aria Vega? Colombian Pop Artist Behind \"Ch\u00e9vere\", Explained",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18361567732174926"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18117646271580764"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17897687928432814",
+     "18064062059545992"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AsKZ83RYEuQdwwUOiBDM0td\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18111237014363763"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "OG2GzCvEWgc",
+    "privacy": "public"
+   }
+  }
  }
 ]
