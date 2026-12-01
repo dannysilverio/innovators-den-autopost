@@ -1,722 +1,726 @@
 {
- "boards": {
-  "NYC Food and Drink": "871094821616248272",
-  "NYC Nightlife and Things to Do": "871094821616248273",
-  "Travel Tips": "871094821616248274",
-  "Style and Culture": "871094821616248275",
-  "Astrology": "871094821616248276",
-  "NYC Art and Culture": "871094821616248277",
-  "Sports": "871094821616261418"
- },
- "pinned": [
-  {
-   "slug": "ginuwine-ro-james-lehman-center-bronx-30-years-of-pony",
-   "board": "NYC Nightlife and Things to Do",
-   "when": "2026-11-10T13:00:00",
-   "note": "video pin, by hand"
+  "boards": {
+    "NYC Food and Drink": "871094821616248272",
+    "NYC Nightlife and Things to Do": "871094821616248273",
+    "Travel Tips": "871094821616248274",
+    "Style and Culture": "871094821616248275",
+    "Astrology": "871094821616248276",
+    "NYC Art and Culture": "871094821616248277",
+    "Sports": "871094821616261418"
   },
-  {
-   "slug": "dens-black-friday-edit-2026-travel-deals",
-   "board": "Travel Tips",
-   "when": "2026-11-14T12:30:00",
-   "metricool_id": 427829072,
-   "source": "catch-up"
-  },
-  {
-   "slug": "haam-williamsburg-plant-based-caribbean-chef-yesenia-ramdass",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-14T20:30:00",
-   "metricool_id": 427829682,
-   "source": "catch-up"
-  },
-  {
-   "slug": "sagittarius-season-2026-sky-to-new-years",
-   "board": "Astrology",
-   "when": "2026-11-15T12:30:00",
-   "metricool_id": 427829692,
-   "source": "catch-up"
-  },
-  {
-   "slug": "top-21-hookah-lounges-in-nyc-hold-the-liquor-pass-the-pipe",
-   "board": "NYC Nightlife and Things to Do",
-   "when": "2026-11-15T20:30:00",
-   "metricool_id": 427829705,
-   "source": "catch-up"
-  },
-  {
-   "slug": "patek-philippe-3452-christies-new-york",
-   "board": "Style and Culture",
-   "when": "2026-11-16T12:30:00",
-   "metricool_id": 427829713,
-   "source": "catch-up"
-  },
-  {
-   "slug": "harlem-and-queens-hand-new-york-a-black-abstraction-season",
-   "board": "NYC Art and Culture",
-   "when": "2026-11-16T20:30:00",
-   "metricool_id": 427829724,
-   "source": "catch-up"
-  },
-  {
-   "slug": "one-year-after-melissa-jamaica-is-open-it-is-not-finished",
-   "board": "Travel Tips",
-   "when": "2026-11-17T12:30:00",
-   "metricool_id": 427829734,
-   "source": "catch-up"
-  },
-  {
-   "slug": "pb-brasserie-harlem-steakhouse-chef-cisse",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-17T20:30:00",
-   "metricool_id": 427829744,
-   "source": "catch-up"
-  },
-  {
-   "slug": "jetblue-bag-fees-holiday-travel",
-   "board": "Travel Tips",
-   "when": "2026-11-18T12:30:00",
-   "metricool_id": 427829758,
-   "source": "catch-up"
-  },
-  {
-   "slug": "met-gala-2027-extraordinary-everyday-fashion",
-   "board": "Style and Culture",
-   "when": "2026-11-18T20:30:00",
-   "metricool_id": 427829771,
-   "source": "catch-up"
-  },
-  {
-   "slug": "calabash-humm-and-the-west-villages-new-art-of-dining",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-19T12:30:00",
-   "metricool_id": 427829782,
-   "source": "catch-up"
-  },
-  {
-   "slug": "hovs-halftime-jay-zs-top-21-bars-ranked",
-   "board": "Style and Culture",
-   "when": "2026-11-19T20:30:00",
-   "metricool_id": 427829788,
-   "source": "catch-up"
-  },
-  {
-   "slug": "this-risotto-inspired-a-gin-glorious-pairing-pecoraro-latteria",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-20T12:30:00",
-   "metricool_id": 427829800,
-   "source": "catch-up"
-  },
-  {
-   "slug": "hidden-harlem-kitchens-with-something-to-prove",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-20T20:30:00",
-   "metricool_id": 427829812,
-   "source": "catch-up"
-  },
-  {
-   "slug": "every-bottle-a-magnum",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-21T12:30:00",
-   "metricool_id": 427829828,
-   "source": "catch-up"
-  },
-  {
-   "slug": "dominican-puerto-rican-thanksgiving-nyc-where-to-order",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-15T21:15:00",
-   "metricool_id": 429451557,
-   "source": "daily"
-  },
-  {
-   "slug": "macys-thanksgiving-day-parade-2026-100th-guide",
-   "board": "NYC Nightlife and Things to Do",
-   "when": "2026-11-16T16:15:00",
-   "metricool_id": 429451572,
-   "source": "daily"
-  },
-  {
-   "slug": "jfk-thanksgiving-travel-2026-airtrain-parking-tsa",
-   "board": "Travel Tips",
-   "when": "2026-11-16T21:15:00",
-   "metricool_id": 430861836,
-   "source": "daily"
-  },
-  {
-   "slug": "urban-civil-rights-museum-harlem",
-   "board": "NYC Art and Culture",
-   "when": "2026-11-17T16:15:00",
-   "metricool_id": 430861850,
-   "source": "daily"
-  },
-  {
-   "slug": "best-steakhouses-in-harlem-a-cut-above-110th",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-17T21:15:00",
-   "metricool_id": 432226809,
-   "source": "daily"
-  },
-  {
-   "slug": "best-hookah-lounges-in-manhattan-8-rooms-worth",
-   "board": "NYC Nightlife and Things to Do",
-   "when": "2026-11-18T16:15:00",
-   "metricool_id": 432226819,
-   "source": "daily"
-  },
-  {
-   "slug": "beaujolais-nouveau-2026-november-19",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-17T22:15:00",
-   "metricool_id": 432230062,
-   "source": "daily"
-  },
-  {
-   "slug": "best-countries-to-live-outside-the-us",
-   "board": "Travel Tips",
-   "when": "2026-11-17T23:15:00",
-   "metricool_id": 432230076,
-   "source": "daily"
-  },
-  {
-   "slug": "where-to-eat-in-harlem-12-classic-restaurants",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-18T21:15:00",
-   "metricool_id": 433616112,
-   "source": "daily"
-  },
-  {
-   "slug": "thanksgiving-2026-best-days-to-fly",
-   "board": "Travel Tips",
-   "when": "2026-11-19T21:15:00",
-   "metricool_id": 434977715,
-   "source": "daily"
-  },
-  {
-   "slug": "best-desserts-in-nyc-21-spots-what-to-order",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-22T21:15:00",
-   "metricool_id": 438136211,
-   "source": "daily"
-  },
-  {
-   "slug": "i-love-paraguay-sunnyside-queens-paraguayan-restaurant",
-   "board": "NYC Food and Drink",
-   "when": "2026-11-23T16:15:00",
-   "metricool_id": 438136222,
-   "source": "daily"
-  },
-  {
-   "slug": "luis-vargas-monchy-lehman-center-bronx-bachateame-new-york",
-   "board": "NYC Nightlife and Things to Do",
-   "when": "2026-11-25T21:15:00",
-   "metricool_id": 442511837,
-   "source": "daily"
-  },
-  {
-   "slug": "luis-arraez-yankees-contract-stats-2027-lineup",
-   "board": "Sports",
-   "when": "2026-11-29T17:58:00",
-   "metricool_id": 446917755,
-   "source": "manual"
+  "pinned": [
+    {
+      "slug": "ginuwine-ro-james-lehman-center-bronx-30-years-of-pony",
+      "board": "NYC Nightlife and Things to Do",
+      "when": "2026-11-10T13:00:00",
+      "note": "video pin, by hand"
+    },
+    {
+      "slug": "dens-black-friday-edit-2026-travel-deals",
+      "board": "Travel Tips",
+      "when": "2026-11-14T12:30:00",
+      "metricool_id": 427829072,
+      "source": "catch-up"
+    },
+    {
+      "slug": "haam-williamsburg-plant-based-caribbean-chef-yesenia-ramdass",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-14T20:30:00",
+      "metricool_id": 427829682,
+      "source": "catch-up"
+    },
+    {
+      "slug": "sagittarius-season-2026-sky-to-new-years",
+      "board": "Astrology",
+      "when": "2026-11-15T12:30:00",
+      "metricool_id": 427829692,
+      "source": "catch-up"
+    },
+    {
+      "slug": "top-21-hookah-lounges-in-nyc-hold-the-liquor-pass-the-pipe",
+      "board": "NYC Nightlife and Things to Do",
+      "when": "2026-11-15T20:30:00",
+      "metricool_id": 427829705,
+      "source": "catch-up"
+    },
+    {
+      "slug": "patek-philippe-3452-christies-new-york",
+      "board": "Style and Culture",
+      "when": "2026-11-16T12:30:00",
+      "metricool_id": 427829713,
+      "source": "catch-up"
+    },
+    {
+      "slug": "harlem-and-queens-hand-new-york-a-black-abstraction-season",
+      "board": "NYC Art and Culture",
+      "when": "2026-11-16T20:30:00",
+      "metricool_id": 427829724,
+      "source": "catch-up"
+    },
+    {
+      "slug": "one-year-after-melissa-jamaica-is-open-it-is-not-finished",
+      "board": "Travel Tips",
+      "when": "2026-11-17T12:30:00",
+      "metricool_id": 427829734,
+      "source": "catch-up"
+    },
+    {
+      "slug": "pb-brasserie-harlem-steakhouse-chef-cisse",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-17T20:30:00",
+      "metricool_id": 427829744,
+      "source": "catch-up"
+    },
+    {
+      "slug": "jetblue-bag-fees-holiday-travel",
+      "board": "Travel Tips",
+      "when": "2026-11-18T12:30:00",
+      "metricool_id": 427829758,
+      "source": "catch-up"
+    },
+    {
+      "slug": "met-gala-2027-extraordinary-everyday-fashion",
+      "board": "Style and Culture",
+      "when": "2026-11-18T20:30:00",
+      "metricool_id": 427829771,
+      "source": "catch-up"
+    },
+    {
+      "slug": "calabash-humm-and-the-west-villages-new-art-of-dining",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-19T12:30:00",
+      "metricool_id": 427829782,
+      "source": "catch-up"
+    },
+    {
+      "slug": "hovs-halftime-jay-zs-top-21-bars-ranked",
+      "board": "Style and Culture",
+      "when": "2026-11-19T20:30:00",
+      "metricool_id": 427829788,
+      "source": "catch-up"
+    },
+    {
+      "slug": "this-risotto-inspired-a-gin-glorious-pairing-pecoraro-latteria",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-20T12:30:00",
+      "metricool_id": 427829800,
+      "source": "catch-up"
+    },
+    {
+      "slug": "hidden-harlem-kitchens-with-something-to-prove",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-20T20:30:00",
+      "metricool_id": 427829812,
+      "source": "catch-up"
+    },
+    {
+      "slug": "every-bottle-a-magnum",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-21T12:30:00",
+      "metricool_id": 427829828,
+      "source": "catch-up"
+    },
+    {
+      "slug": "dominican-puerto-rican-thanksgiving-nyc-where-to-order",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-15T21:15:00",
+      "metricool_id": 429451557,
+      "source": "daily"
+    },
+    {
+      "slug": "macys-thanksgiving-day-parade-2026-100th-guide",
+      "board": "NYC Nightlife and Things to Do",
+      "when": "2026-11-16T16:15:00",
+      "metricool_id": 429451572,
+      "source": "daily"
+    },
+    {
+      "slug": "jfk-thanksgiving-travel-2026-airtrain-parking-tsa",
+      "board": "Travel Tips",
+      "when": "2026-11-16T21:15:00",
+      "metricool_id": 430861836,
+      "source": "daily"
+    },
+    {
+      "slug": "urban-civil-rights-museum-harlem",
+      "board": "NYC Art and Culture",
+      "when": "2026-11-17T16:15:00",
+      "metricool_id": 430861850,
+      "source": "daily"
+    },
+    {
+      "slug": "best-steakhouses-in-harlem-a-cut-above-110th",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-17T21:15:00",
+      "metricool_id": 432226809,
+      "source": "daily"
+    },
+    {
+      "slug": "best-hookah-lounges-in-manhattan-8-rooms-worth",
+      "board": "NYC Nightlife and Things to Do",
+      "when": "2026-11-18T16:15:00",
+      "metricool_id": 432226819,
+      "source": "daily"
+    },
+    {
+      "slug": "beaujolais-nouveau-2026-november-19",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-17T22:15:00",
+      "metricool_id": 432230062,
+      "source": "daily"
+    },
+    {
+      "slug": "best-countries-to-live-outside-the-us",
+      "board": "Travel Tips",
+      "when": "2026-11-17T23:15:00",
+      "metricool_id": 432230076,
+      "source": "daily"
+    },
+    {
+      "slug": "where-to-eat-in-harlem-12-classic-restaurants",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-18T21:15:00",
+      "metricool_id": 433616112,
+      "source": "daily"
+    },
+    {
+      "slug": "thanksgiving-2026-best-days-to-fly",
+      "board": "Travel Tips",
+      "when": "2026-11-19T21:15:00",
+      "metricool_id": 434977715,
+      "source": "daily"
+    },
+    {
+      "slug": "best-desserts-in-nyc-21-spots-what-to-order",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-22T21:15:00",
+      "metricool_id": 438136211,
+      "source": "daily"
+    },
+    {
+      "slug": "i-love-paraguay-sunnyside-queens-paraguayan-restaurant",
+      "board": "NYC Food and Drink",
+      "when": "2026-11-23T16:15:00",
+      "metricool_id": 438136222,
+      "source": "daily"
+    },
+    {
+      "slug": "luis-vargas-monchy-lehman-center-bronx-bachateame-new-york",
+      "board": "NYC Nightlife and Things to Do",
+      "when": "2026-11-25T21:15:00",
+      "metricool_id": 442511837,
+      "source": "daily"
+    },
+    {
+      "slug": "luis-arraez-yankees-contract-stats-2027-lineup",
+      "board": "Sports",
+      "when": "2026-11-29T17:58:00",
+      "metricool_id": 446917755,
+      "source": "manual"
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "the-man-who-carried-scotland-home",
+      "reason": "no real photo on the story (only the Den logo); pin once a Nikka photo is added to the story"
+    },
+    {
+      "slug": "gta-6-release-date-and-the-new-zelda",
+      "reason": "tech and gaming release news, AI illustration, no fitting board"
+    },
+    {
+      "slug": "the-hottest-table-in-new-york-after-10",
+      "reason": "no real photo (hero image yemeni-coffee-houses-nyc-late-night.jpg returns 404 on the site)"
+    },
+    {
+      "slug": "i-love-paraguay-the-family-table-that-brought",
+      "reason": "no real photo (hero image i-love-paraguay-sunnyside-queens-paraguayan-restaurant.jpg returns 404 on the site; story is evergreen Food & Wine for NYC Food and Drink, re-pin once the photo is fixed)"
+    },
+    {
+      "slug": "the-lox-longevity-jadakiss-styles-p-sheek-louch",
+      "reason": "celebrity music profile, not a ranking; hero is an AI illustration"
+    },
+    {
+      "slug": "best-dominican-restaurants-washington-heights-inwood",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-free-places-to-work-remotely-nyc",
+      "reason": "no fitting board (Business Growth) and hero is an AI illustration"
+    },
+    {
+      "slug": "what-to-watch-december-2026-movies-tv",
+      "reason": "no real photo (hero is an AI illustration)"
+    },
+    {
+      "slug": "best-late-night-eats-nyc-open-past-midnight",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-mofongo-spots-nyc-all-five-boroughs",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-rooftop-restaurants-nyc-open-winter",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-birthday-dinner-spots-groups-nyc",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-rooftop-bars-nyc-all-five-boroughs",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-cigar-lounges-nyc-all-five-boroughs",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-places-to-watch-the-game-nyc",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen bar ranking for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "free-things-to-do-nyc-this-winter",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen things to do for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "free-museum-days-and-nights-nyc",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Art for NYC Art and Culture, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "carson-benge-mets-first-20-20-rookie-season",
+      "reason": "sports results (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
+      "reason": "lawsuit and legal news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
+      "reason": "sports, single-night event already over (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
+      "reason": "health news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "angies-got-a-tape-tupac-30-years",
+      "reason": "celebrity news and criminal case coverage (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "brewers-misiorowski-awards-week-blueprint",
+      "reason": "sports results and awards (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "chatgpt-business-hub-claim-your-business-profile",
+      "reason": "tech and AI news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
+      "reason": "awards night already over (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
+      "reason": "sports news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "david-bednar-yankees-qualifying-offer-decision",
+      "reason": "sports news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
+      "reason": "sports news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
+      "reason": "breaking education news, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "faa-ground-stop-flight-canceled-refund-rights",
+      "reason": "breaking news (FAA ground stop) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
+      "reason": "finance and markets (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "kandinsky-betonte-ecken-christies-auction",
+      "reason": "single-night auction news (Christie's sale Nov 17), dated after the sale (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "best-states-to-move-to-from-new-york",
+      "reason": "finance (cost of living and taxes) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
+      "reason": "music and celebrity news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "giants-in-first-jets-in-last-where-new",
+      "reason": "sports results (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "nba-viewership-is-up-not-down-what",
+      "reason": "sports news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
+      "reason": "sports news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
+      "reason": "sports results (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "the-eye-poke-nobody-called-gane-keeps",
+      "reason": "sports results (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-atlanta-inside",
+      "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-los-angeles-skip",
+      "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-chicago-the-windy",
+      "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-miami-less-bottle",
+      "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "small-business-saturday-2026-holiday-playbook",
+      "reason": "business and retail news, no fitting board (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "three-supplements-are-all-over-your-feed-only",
+      "reason": "health study / supplements, not evergreen visual (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "equifax-sent-lenders-the-wrong-credit-scores",
+      "reason": "legal and finance news (settlement) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
+      "reason": "sports and finance news (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
+      "reason": "sports, single-night game preview (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "best-hookah-lounges-houston-midtown-galleria-sugar-land",
+      "reason": "no fitting board (Houston ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "best-hookah-lounges-dallas-fort-worth-irving-richardson",
+      "reason": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "best-hookah-lounges-connecticut-new-haven-hartford-stamford",
+      "reason": "no fitting board (Connecticut ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "best-hookah-lounges-north-jersey-paterson-clifton-newark",
+      "reason": "no fitting board (North Jersey ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "who-is-lucy-vives-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "who-is-bulin-47-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking (waiting in backlog for Guides and Best Lists)"
+    },
+    {
+      "slug": "california-earthquake-today-5-0-manhattan-beach-lax-what-to-know",
+      "reason": "breaking news (earthquake, time-bound travel alert)"
+    },
+    {
+      "slug": "week-12-fantasy-football-injuries-whos-out-sunday",
+      "reason": "sports, time-bound weekly injury report"
+    },
+    {
+      "slug": "best-heated-enclosed-rooftops-nyc-winter",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "art-galleries-harlem-bronx-to-visit",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Art for NYC Art and Culture, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-rooftop-bars-brooklyn-williamsburg-dumbo-bushwick",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-rooftop-brunch-spots-nyc-heated-year-round",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-places-to-dance-bachata-salsa-nyc",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Music for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "best-outdoor-basketball-courts-nyc-all-five-boroughs",
+      "reason": "no real photo (hero is an AI illustration; story is evergreen Sports guide for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
+    },
+    {
+      "slug": "free-ai-tools-small-business-owners",
+      "reason": "tech and AI news, no fitting board"
+    },
+    {
+      "slug": "who-is-el-lauti-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking"
+    },
+    {
+      "slug": "who-is-alleh-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking"
+    },
+    {
+      "slug": "who-is-chuyin-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking"
+    },
+    {
+      "slug": "who-is-aria-vega-age-hometown-biggest-songs",
+      "reason": "celebrity music profile, not a ranking"
+    },
+    {
+      "slug": "best-hookah-lounges-las-vegas-strip-chinatown-henderson",
+      "reason": "no fitting board (Las Vegas ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-orlando-international-drive-kissimmee",
+      "reason": "no fitting board (Orlando ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-washington-dc-u-street-adams-morgan",
+      "reason": "no fitting board (Washington DC ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-philadelphia-south-street-northeast-philly",
+      "reason": "no fitting board (Philadelphia ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "a1c-test-explained-what-your-number-means",
+      "reason": "health explainer, no fitting board"
+    },
+    {
+      "slug": "blood-pressure-numbers-explained-what-readings-mean",
+      "reason": "health explainer, no fitting board"
+    },
+    {
+      "slug": "things-to-know-before-starting-glp-1-medication",
+      "reason": "health explainer, no fitting board"
+    },
+    {
+      "slug": "ozempic-wegovy-mounjaro-zepbound-side-effects-12-questions",
+      "reason": "health explainer, no fitting board"
+    },
+    {
+      "slug": "tupac-tapes-netflix-angie-martinez-what-we-learned",
+      "reason": "celebrity news and criminal case coverage (Keffe D), not evergreen"
+    }
+  ],
+  "pending_boards": {},
+  "backlog": [
+    {
+      "slug": "carson-benge-mets-first-20-20-rookie-season",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "lawsuit and legal news"
+    },
+    {
+      "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports, single-night event already over"
+    },
+    {
+      "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "health news"
+    },
+    {
+      "slug": "angies-got-a-tape-tupac-30-years",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity news and criminal case coverage"
+    },
+    {
+      "slug": "brewers-misiorowski-awards-week-blueprint",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results and awards"
+    },
+    {
+      "slug": "chatgpt-business-hub-claim-your-business-profile",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "tech and AI news"
+    },
+    {
+      "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "awards night already over"
+    },
+    {
+      "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "david-bednar-yankees-qualifying-offer-decision",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "breaking education news, no fitting board"
+    },
+    {
+      "slug": "faa-ground-stop-flight-canceled-refund-rights",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "breaking news (FAA ground stop)"
+    },
+    {
+      "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "finance and markets"
+    },
+    {
+      "slug": "kandinsky-betonte-ecken-christies-auction",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "single-night auction news (Christie's sale Nov 17), dated after the sale"
+    },
+    {
+      "slug": "best-states-to-move-to-from-new-york",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "finance (cost of living and taxes)"
+    },
+    {
+      "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "music and celebrity news"
+    },
+    {
+      "slug": "giants-in-first-jets-in-last-where-new",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "nba-viewership-is-up-not-down-what",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports news"
+    },
+    {
+      "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "the-eye-poke-nobody-called-gane-keeps",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports results"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-atlanta-inside",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-los-angeles-skip",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-chicago-the-windy",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "top-10-hookah-lounges-in-miami-less-bottle",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "hookah guide outside NYC, no fitting board"
+    },
+    {
+      "slug": "small-business-saturday-2026-holiday-playbook",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "business and retail news, no fitting board"
+    },
+    {
+      "slug": "three-supplements-are-all-over-your-feed-only",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "health study / supplements, not evergreen visual"
+    },
+    {
+      "slug": "equifax-sent-lenders-the-wrong-credit-scores",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "legal and finance news (settlement)"
+    },
+    {
+      "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports and finance news"
+    },
+    {
+      "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "sports, single-night game preview"
+    },
+    {
+      "slug": "best-hookah-lounges-houston-midtown-galleria-sugar-land",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Houston ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-dallas-fort-worth-irving-richardson",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-connecticut-new-haven-hartford-stamford",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (Connecticut ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "best-hookah-lounges-north-jersey-paterson-clifton-newark",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "no fitting board (North Jersey ranking, boards are NYC-focused)"
+    },
+    {
+      "slug": "who-is-lucy-vives-age-hometown-biggest-songs",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity music profile, not a ranking"
+    },
+    {
+      "slug": "who-is-bulin-47-age-hometown-biggest-songs",
+      "board": "Guides and Best Lists",
+      "was_skipped_for": "celebrity music profile, not a ranking"
+    }
+  ],
+  "boards_by_name": {
+    "Music and Concerts": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Business and Entrepreneurship": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Health and Wellness": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Law and Your Rights": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Money and Personal Finance": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Tech and Innovation": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "People to Know": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
+    "Guides and Best Lists": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)"
   }
- ],
- "skipped": [
-  {
-   "slug": "the-man-who-carried-scotland-home",
-   "reason": "no real photo on the story (only the Den logo); pin once a Nikka photo is added to the story"
-  },
-  {
-   "slug": "gta-6-release-date-and-the-new-zelda",
-   "reason": "tech and gaming release news, AI illustration, no fitting board"
-  },
-  {
-   "slug": "the-hottest-table-in-new-york-after-10",
-   "reason": "no real photo (hero image yemeni-coffee-houses-nyc-late-night.jpg returns 404 on the site)"
-  },
-  {
-   "slug": "i-love-paraguay-the-family-table-that-brought",
-   "reason": "no real photo (hero image i-love-paraguay-sunnyside-queens-paraguayan-restaurant.jpg returns 404 on the site; story is evergreen Food & Wine for NYC Food and Drink, re-pin once the photo is fixed)"
-  },
-  {
-   "slug": "the-lox-longevity-jadakiss-styles-p-sheek-louch",
-   "reason": "celebrity music profile, not a ranking; hero is an AI illustration"
-  },
-  {
-   "slug": "best-dominican-restaurants-washington-heights-inwood",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-free-places-to-work-remotely-nyc",
-   "reason": "no fitting board (Business Growth) and hero is an AI illustration"
-  },
-  {
-   "slug": "what-to-watch-december-2026-movies-tv",
-   "reason": "no real photo (hero is an AI illustration)"
-  },
-  {
-   "slug": "best-late-night-eats-nyc-open-past-midnight",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-mofongo-spots-nyc-all-five-boroughs",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-rooftop-restaurants-nyc-open-winter",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-birthday-dinner-spots-groups-nyc",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-rooftop-bars-nyc-all-five-boroughs",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-cigar-lounges-nyc-all-five-boroughs",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-places-to-watch-the-game-nyc",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen bar ranking for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "free-things-to-do-nyc-this-winter",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen things to do for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "free-museum-days-and-nights-nyc",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Art for NYC Art and Culture, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "carson-benge-mets-first-20-20-rookie-season",
-   "reason": "sports results (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
-   "reason": "lawsuit and legal news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
-   "reason": "sports, single-night event already over (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
-   "reason": "health news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "angies-got-a-tape-tupac-30-years",
-   "reason": "celebrity news and criminal case coverage (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "brewers-misiorowski-awards-week-blueprint",
-   "reason": "sports results and awards (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "chatgpt-business-hub-claim-your-business-profile",
-   "reason": "tech and AI news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
-   "reason": "awards night already over (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
-   "reason": "sports news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "david-bednar-yankees-qualifying-offer-decision",
-   "reason": "sports news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
-   "reason": "sports news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
-   "reason": "breaking education news, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "faa-ground-stop-flight-canceled-refund-rights",
-   "reason": "breaking news (FAA ground stop) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
-   "reason": "finance and markets (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "kandinsky-betonte-ecken-christies-auction",
-   "reason": "single-night auction news (Christie's sale Nov 17), dated after the sale (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "best-states-to-move-to-from-new-york",
-   "reason": "finance (cost of living and taxes) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
-   "reason": "music and celebrity news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "giants-in-first-jets-in-last-where-new",
-   "reason": "sports results (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "nba-viewership-is-up-not-down-what",
-   "reason": "sports news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
-   "reason": "sports news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
-   "reason": "sports results (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "the-eye-poke-nobody-called-gane-keeps",
-   "reason": "sports results (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-atlanta-inside",
-   "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-los-angeles-skip",
-   "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-chicago-the-windy",
-   "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-miami-less-bottle",
-   "reason": "hookah guide outside NYC, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "small-business-saturday-2026-holiday-playbook",
-   "reason": "business and retail news, no fitting board (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "three-supplements-are-all-over-your-feed-only",
-   "reason": "health study / supplements, not evergreen visual (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "equifax-sent-lenders-the-wrong-credit-scores",
-   "reason": "legal and finance news (settlement) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
-   "reason": "sports and finance news (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
-   "reason": "sports, single-night game preview (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "best-hookah-lounges-houston-midtown-galleria-sugar-land",
-   "reason": "no fitting board (Houston ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "best-hookah-lounges-dallas-fort-worth-irving-richardson",
-   "reason": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "best-hookah-lounges-connecticut-new-haven-hartford-stamford",
-   "reason": "no fitting board (Connecticut ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "best-hookah-lounges-north-jersey-paterson-clifton-newark",
-   "reason": "no fitting board (North Jersey ranking, boards are NYC-focused) (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "who-is-lucy-vives-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "who-is-bulin-47-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking (waiting in backlog for Guides and Best Lists)"
-  },
-  {
-   "slug": "california-earthquake-today-5-0-manhattan-beach-lax-what-to-know",
-   "reason": "breaking news (earthquake, time-bound travel alert)"
-  },
-  {
-   "slug": "week-12-fantasy-football-injuries-whos-out-sunday",
-   "reason": "sports, time-bound weekly injury report"
-  },
-  {
-   "slug": "best-heated-enclosed-rooftops-nyc-winter",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "art-galleries-harlem-bronx-to-visit",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Art for NYC Art and Culture, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-rooftop-bars-brooklyn-williamsburg-dumbo-bushwick",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Culture for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-rooftop-brunch-spots-nyc-heated-year-round",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Food & Wine for NYC Food and Drink, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-places-to-dance-bachata-salsa-nyc",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Music for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "best-outdoor-basketball-courts-nyc-all-five-boroughs",
-   "reason": "no real photo (hero is an AI illustration; story is evergreen Sports guide for NYC Nightlife and Things to Do, re-pin once a real photo is added)"
-  },
-  {
-   "slug": "free-ai-tools-small-business-owners",
-   "reason": "tech and AI news, no fitting board"
-  },
-  {
-   "slug": "who-is-el-lauti-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking"
-  },
-  {
-   "slug": "who-is-alleh-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking"
-  },
-  {
-   "slug": "who-is-chuyin-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking"
-  },
-  {
-   "slug": "who-is-aria-vega-age-hometown-biggest-songs",
-   "reason": "celebrity music profile, not a ranking"
-  },
-  {
-   "slug": "best-hookah-lounges-las-vegas-strip-chinatown-henderson",
-   "reason": "no fitting board (Las Vegas ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-orlando-international-drive-kissimmee",
-   "reason": "no fitting board (Orlando ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-washington-dc-u-street-adams-morgan",
-   "reason": "no fitting board (Washington DC ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-philadelphia-south-street-northeast-philly",
-   "reason": "no fitting board (Philadelphia ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "a1c-test-explained-what-your-number-means",
-   "reason": "health explainer, no fitting board"
-  },
-  {
-   "slug": "blood-pressure-numbers-explained-what-readings-mean",
-   "reason": "health explainer, no fitting board"
-  },
-  {
-   "slug": "things-to-know-before-starting-glp-1-medication",
-   "reason": "health explainer, no fitting board"
-  },
-  {
-   "slug": "ozempic-wegovy-mounjaro-zepbound-side-effects-12-questions",
-   "reason": "health explainer, no fitting board"
-  }
- ],
- "pending_boards": {},
- "backlog": [
-  {
-   "slug": "carson-benge-mets-first-20-20-rookie-season",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports results"
-  },
-  {
-   "slug": "elvis-eminem-suno-lawsuits-ai-music-creators",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "lawsuit and legal news"
-  },
-  {
-   "slug": "ufc-334-start-time-msg-full-card-how-to-watch",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports, single-night event already over"
-  },
-  {
-   "slug": "fda-glp1-eye-warning-naion-ozempic-wegovy-mounjaro",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "health news"
-  },
-  {
-   "slug": "angies-got-a-tape-tupac-30-years",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "celebrity news and criminal case coverage"
-  },
-  {
-   "slug": "brewers-misiorowski-awards-week-blueprint",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports results and awards"
-  },
-  {
-   "slug": "chatgpt-business-hub-claim-your-business-profile",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "tech and AI news"
-  },
-  {
-   "slug": "latin-grammys-2026-edgar-barrera-who-runs-latin-music",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "awards night already over"
-  },
-  {
-   "slug": "merab-dvalishvili-abu-dhabi-attack-fighters-higher-standard",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports news"
-  },
-  {
-   "slug": "david-bednar-yankees-qualifying-offer-decision",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports news"
-  },
-  {
-   "slug": "cam-schlittler-bobby-witt-jr-yankees-trade",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports news"
-  },
-  {
-   "slug": "shsat-retest-glitch-what-nyc-families-need-to-know",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "breaking education news, no fitting board"
-  },
-  {
-   "slug": "faa-ground-stop-flight-canceled-refund-rights",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "breaking news (FAA ground stop)"
-  },
-  {
-   "slug": "ai-stock-selloff-rate-hike-what-to-do-with-your-money",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "finance and markets"
-  },
-  {
-   "slug": "kandinsky-betonte-ecken-christies-auction",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "single-night auction news (Christie's sale Nov 17), dated after the sale"
-  },
-  {
-   "slug": "best-states-to-move-to-from-new-york",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "finance (cost of living and taxes)"
-  },
-  {
-   "slug": "tarima-hip-hop-report-don-toliver-sets-nitrous",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "music and celebrity news"
-  },
-  {
-   "slug": "giants-in-first-jets-in-last-where-new",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports results"
-  },
-  {
-   "slug": "nba-viewership-is-up-not-down-what",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports news"
-  },
-  {
-   "slug": "david-bednar-accepts-the-yankees-23-15m-qualifying",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports news"
-  },
-  {
-   "slug": "amanda-nunes-fought-the-wrong-fight-how-kayla",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports results"
-  },
-  {
-   "slug": "the-eye-poke-nobody-called-gane-keeps",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports results"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-atlanta-inside",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "hookah guide outside NYC, no fitting board"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-los-angeles-skip",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "hookah guide outside NYC, no fitting board"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-chicago-the-windy",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "hookah guide outside NYC, no fitting board"
-  },
-  {
-   "slug": "top-10-hookah-lounges-in-miami-less-bottle",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "hookah guide outside NYC, no fitting board"
-  },
-  {
-   "slug": "small-business-saturday-2026-holiday-playbook",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "business and retail news, no fitting board"
-  },
-  {
-   "slug": "three-supplements-are-all-over-your-feed-only",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "health study / supplements, not evergreen visual"
-  },
-  {
-   "slug": "equifax-sent-lenders-the-wrong-credit-scores",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "legal and finance news (settlement)"
-  },
-  {
-   "slug": "skubal-mets-450-million-cohen-spending-does-it-make-sense",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports and finance news"
-  },
-  {
-   "slug": "knicks-vs-pacers-tonight-time-tv-injuries-nba-cup",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "sports, single-night game preview"
-  },
-  {
-   "slug": "best-hookah-lounges-houston-midtown-galleria-sugar-land",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "no fitting board (Houston ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-dallas-fort-worth-irving-richardson",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "no fitting board (Dallas-Fort Worth ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-connecticut-new-haven-hartford-stamford",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "no fitting board (Connecticut ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "best-hookah-lounges-north-jersey-paterson-clifton-newark",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "no fitting board (North Jersey ranking, boards are NYC-focused)"
-  },
-  {
-   "slug": "who-is-lucy-vives-age-hometown-biggest-songs",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "celebrity music profile, not a ranking"
-  },
-  {
-   "slug": "who-is-bulin-47-age-hometown-biggest-songs",
-   "board": "Guides and Best Lists",
-   "was_skipped_for": "celebrity music profile, not a ranking"
-  }
- ],
- "boards_by_name": {
-  "Music and Concerts": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Business and Entrepreneurship": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Health and Wellness": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Law and Your Rights": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Money and Personal Finance": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Tech and Innovation": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "People to Know": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)",
-  "Guides and Best Lists": "created 2026-11-29, id not looked up yet (Metricool resolves the exact name)"
- }
 }
