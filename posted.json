@@ -5719,5 +5719,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "posted_at": "2026-12-01T09:06-05:00",
+  "mode": "original",
+  "run_id": "20261201-1403-46662457455",
+  "story_id": "den-original-207d90fd-5223-5f81-befd-ef222398d2db",
+  "topic": "Music",
+  "title": "Who Is Alleh? Venezuelan Merenguet\u00f3n Artist Behind \"Capaz\", Explained",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18020723108963809"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18137824045775357"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18103803530395273",
+     "18151368394567609"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AxAvK0i_j-WTtGXP1gXHfMf\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18437074072151583"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "ijLUpR34aUA",
+    "privacy": "public"
+   }
+  }
  }
 ]
