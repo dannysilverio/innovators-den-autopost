@@ -5803,5 +5803,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "posted_at": "2026-12-02T08:19-05:00",
+  "mode": "original",
+  "run_id": "20261202-1317-46889290726",
+  "story_id": "den-original-ded842c4-0b9e-5b67-b538-f5f2b4ce43a8",
+  "topic": "Music",
+  "title": "Who Is El Lauti? Argentine Cumbia Artist Behind \"Quien Dice\", Explained",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18257873584308449"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17876610531662375"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18094369775263531",
+     "18640651420065211"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A_JtuHtQcRXPpUVZC_evWAY\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18117587666144510"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "d6hYsKZSn4o",
+    "privacy": "public"
+   }
+  }
  }
 ]
