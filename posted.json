@@ -5761,5 +5761,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-01",
+  "posted_at": "2026-12-01T21:39-05:00",
+  "mode": "original",
+  "run_id": "20261202-0237-46796075651",
+  "story_id": "den-original-f4095fd1-6f7d-4379-8873-882a254b0ea9",
+  "topic": "Sports",
+  "title": "MLB Lockout 2026: What Manfred's Letter Says and What Happens Next",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17881869624567696"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18122732668786987"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18191082538413148",
+     "18036607310911151"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AxH5D4jyQIFd-MeeZldcPnu\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18007933473011116"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "gM6xhFoBsOE",
+    "privacy": "public"
+   }
+  }
  }
 ]
