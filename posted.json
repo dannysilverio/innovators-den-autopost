@@ -5887,5 +5887,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-03",
+  "posted_at": "2026-12-03T11:25-05:00",
+  "mode": "baseline",
+  "run_id": "20261203-1622-47145355633",
+  "story_id": "079be938-8af4-4312-8270-edf0e5f5517b",
+  "topic": "Spotlight",
+  "title": "A Decade After Leaving, JoJo Siwa Takes It Back to One in Trailer For Season 3 of \u2018Dance Moms: New Era\u2019: \u2018Welcome to California\u2019",
+  "source": "Billboard New Artists",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18439900621195732"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18099413267168821"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18096969521357845",
+     "18510456952102350"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"APaZY58FFC9vZIoze215DDz\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18135073666761679"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "5SUZQjVUBe0",
+    "privacy": "public"
+   }
+  }
  }
 ]
