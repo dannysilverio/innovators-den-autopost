@@ -5929,5 +5929,40 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "posted_at": "2026-12-04T11:05-05:00",
+  "mode": "baseline",
+  "run_id": "20261204-1603-47371050844",
+  "story_id": "18e9f941-76cd-487b-93a9-debd890324ee",
+  "topic": "Dining",
+  "title": "6 Cool Food People on the Best Gifts They\u2019ve Ever Received",
+  "source": "Eater",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": false,
+    "error": "POST https://graph.instagram.com/v21.0/17841457652102505/media -> 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 14:04:46 PST. The current time is Friday, 04-Dec-26 08:04:17 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALAIRUMeDtVu2SGlymP6C_c\"}}"
+   },
+   "instagram_stories": {
+    "ok": false,
+    "error": "frame 1: POST https://graph.instagram.com/v21.0/17841457652102505/media -> 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 14:04:46 PST. The current time is Friday, 04-Dec-26 08:04:17 PST.\",\"type\":\"OAuthExce; frame 2: POST https://graph.instagram.com/v21.0/17841457652102505/media -> 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 14:04:46 PST. The current time is Friday, 04-Dec-26 08:04:18 PST.\",\"type\":\"OAuthExce"
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1BJ_UnVduwUSWSuXH3PtcR\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17903847192655474"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "OPHryeB0Taw",
+    "privacy": "public"
+   }
+  }
  }
 ]
