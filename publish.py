@@ -88,9 +88,30 @@ def _people_tags(post, n=0):
     return [{"username": u, "x": round((i + 1) / (len(partners) + 1), 2), "y": 0.62} for i, u in enumerate(partners)] or None
 
 # ---------- Instagram (Graph API content publishing) ----------
+_ig_checked = False
+
+
+def _ig_refresh(tok):
+    """Long-lived Instagram-login tokens last 60 days; refreshing (allowed once the token is 24h old) extends them.
+    Runs once per process, never blocks. A password change or security reset still kills the token: make a new one then."""
+    global _ig_checked
+    if _ig_checked or (os.environ.get("IG_GRAPH_HOST") or "graph.instagram.com") != "graph.instagram.com":
+        return
+    _ig_checked = True
+    try:
+        r, _ = http("GET", f"https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={tok}")
+        days = round((r.get("expires_in") or 0) / 86400)
+        print(f"instagram: token refreshed, good for about {days} more days")
+        if r.get("access_token") and r["access_token"] != tok:
+            print("instagram: WARNING Meta issued a new token string; update the IG_ACCESS_TOKEN secret")
+    except Exception as e:
+        print(f"instagram: token refresh skipped ({str(e)[:160]})")
+
+
 def instagram(post, urls):
     host = os.environ.get("IG_GRAPH_HOST") or "graph.instagram.com"
     ver, uid, tok = os.environ.get("IG_API_VERSION", "v21.0"), os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
+    _ig_refresh(tok)
     base = f"https://{host}/{ver}"
     kids, alts = [], V.alt_texts(post, len(urls))
     for i, u in enumerate(urls):
