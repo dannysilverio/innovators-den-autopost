@@ -5999,5 +5999,34 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "posted_at": "2026-12-04T13:16-05:00",
+  "mode": "manual",
+  "run_id": "20261204-1814-47395379704",
+  "story_id": "den-la-tablee-2026-20261204",
+  "topic": "Food & Wine",
+  "title": "\u00c0 Table: The Rh\u00f4ne Returns to New York, and So Do We",
+  "source": "The Innovators Den",
+  "writer": "manual",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18010684646790704"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18150007315586728"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18221158738358449",
+     "17900296533417114"
+    ]
+   }
+  }
  }
 ]
