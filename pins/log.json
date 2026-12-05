@@ -217,6 +217,13 @@
       "when": "2026-11-29T17:58:00",
       "metricool_id": 446917755,
       "source": "manual"
+    },
+    {
+      "slug": "la-tablee-nyc-2026-rhone-wine-festival-tickets",
+      "board": "NYC Food and Drink",
+      "when": "2026-12-04T21:15:00",
+      "metricool_id": 454920000,
+      "source": "daily"
     }
   ],
   "skipped": [
