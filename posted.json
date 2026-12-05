@@ -6099,5 +6099,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-05",
+  "posted_at": "2026-12-05T11:07-05:00",
+  "mode": "original",
+  "run_id": "20261205-1604-47539429550",
+  "story_id": "den-original-a8c734f0-8a4e-4404-90c7-2e182c554d63",
+  "topic": "Finance",
+  "title": "Warren Buffett Dies at 96: 6 Money Lessons New Yorkers Can Use",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17997515864877726"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18134470678701101"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17987462318901430",
+     "18035077061879120"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ARfV_ygiD1HaMkkVepesLbe\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18034227248871733"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "iTwWSNMR1S8",
+    "privacy": "public"
+   }
+  }
  }
 ]
