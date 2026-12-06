@@ -224,6 +224,13 @@
       "when": "2026-12-04T21:15:00",
       "metricool_id": 454920000,
       "source": "daily"
+    },
+    {
+      "slug": "patek-philippe-3452-sold-4-15-million-christies-new-york-record",
+      "board": "Style and Culture",
+      "when": "2026-12-05T21:15:00",
+      "metricool_id": 455935824,
+      "source": "daily"
     }
   ],
   "skipped": [
@@ -542,6 +549,38 @@
     {
       "slug": "mlb-lockout-2026-manfred-letter-salary-cap-what-happens-next",
       "reason": "sports and labor news, not evergreen"
+    },
+    {
+      "slug": "week-13-fantasy-football-giants-skattebo-who-steps-up",
+      "reason": "sports news, not evergreen"
+    },
+    {
+      "slug": "ny-state-of-health-open-enrollment-2027-deadline-dec-15",
+      "reason": "health and insurance deadline, no fitting board"
+    },
+    {
+      "slug": "medicare-open-enrollment-ends-december-7-what-to-check",
+      "reason": "health and insurance deadline, no fitting board"
+    },
+    {
+      "slug": "the-game-awards-2026-nominees-start-time-how-to-watch",
+      "reason": "tech and gaming single-night event"
+    },
+    {
+      "slug": "nyc-rent-freeze-upheld-what-ruling-means-for-your-lease",
+      "reason": "legal news"
+    },
+    {
+      "slug": "warren-buffett-dies-6-money-lessons-new-yorkers",
+      "reason": "breaking news and finance"
+    },
+    {
+      "slug": "free-legal-help-nyc-12-places-to-call",
+      "reason": "legal topic, no fitting board"
+    },
+    {
+      "slug": "money-moves-to-make-before-year-end-2026",
+      "reason": "finance, no fitting board"
     }
   ],
   "pending_boards": {},
