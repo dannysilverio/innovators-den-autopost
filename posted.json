@@ -6519,5 +6519,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-10",
+  "posted_at": "2026-12-10T11:06-05:00",
+  "mode": "baseline",
+  "run_id": "20261210-1603-48587191164",
+  "story_id": "0560e9e6-63db-4b85-b22e-5d8876fc0806",
+  "topic": "Astrology",
+  "title": "December 10 Birthday Horoscope 2026",
+  "source": "Cafe Astrology",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18116377061629070"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18174172357475308"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17994831018116986",
+     "18114670349218911"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AAe_ODP4LHdbTOM8Ndgc4cI\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17948506281370990"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "ffyU4YEjNB4",
+    "privacy": "public"
+   }
+  }
  }
 ]
