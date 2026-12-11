@@ -6561,5 +6561,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-11",
+  "posted_at": "2026-12-11T11:06-05:00",
+  "mode": "baseline",
+  "run_id": "20261211-1603-48819968576",
+  "story_id": "cf543aba-f7a3-4f66-9aee-fa1e4f4c92b4",
+  "topic": "Innovation",
+  "title": "Principal Financial Group outage update: Stock sinks, lawsuit filed as 401(k) disruption drags on",
+  "source": "Fast Company",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18422111677081214"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17933476128182495"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18060588647807278",
+     "18124665451948075"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Abc_VL5DcPlRWmeqBk3lhux\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17996956416111342"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "0sMyj0QcBFI",
+    "privacy": "public"
+   }
+  }
  }
 ]
