@@ -6603,5 +6603,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "posted_at": "2026-12-12T11:06-05:00",
+  "mode": "original",
+  "run_id": "20261212-1603-48994813687",
+  "story_id": "den-original-b22fa077-dc0f-4921-873f-d0e6d8d3271a",
+  "topic": "Music",
+  "title": "Gotye Sues Doechii for $10M Over \"Anxiety\": What the Lawsuit Says",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18149106832592658"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18023357765954864"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18461440735122464",
+     "18415806967093287"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A0FqzuH_5YTviqEXpA3xdYl\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18097888235192815"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "cPU6Xs1zqfE",
+    "privacy": "public"
+   }
+  }
  }
 ]
