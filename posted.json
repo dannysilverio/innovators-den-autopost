@@ -6687,5 +6687,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-12",
+  "posted_at": "2026-12-12T15:07-05:00",
+  "mode": "original",
+  "run_id": "20261212-2004-49019538162",
+  "story_id": "den-original-a9c400ca-b1d5-413e-a28a-00b9b25161a7",
+  "topic": "Sports",
+  "title": "Knicks vs. Heat Tonight: Time, TV and Injuries After the Skid Ends",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18002819334045503"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18651029194056853"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18140153149785487",
+     "18039795530907585"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AclxKOigL6PUgHnT7xpUz4Q\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17964382614265571"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "tIiEFQIsmjk",
+    "privacy": "public"
+   }
+  }
  }
 ]
