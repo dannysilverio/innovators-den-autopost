@@ -7149,5 +7149,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "posted_at": "2026-12-16T11:19-05:00",
+  "mode": "original",
+  "run_id": "20261216-1616-49840112859",
+  "story_id": "den-original-3405ebb4-d317-4f6d-8873-a39b11b6fceb",
+  "topic": "Culture",
+  "title": "When Is the Next Power Coming Out? Power: Origins Lands in March 2027",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18018644807987227"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17963850900015730"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18006518786812416",
+     "18116977625242511"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Apf5lvBfNGIwzTsq5UlWq-0\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18652673962042004"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "Wrd_45aW5MA",
+    "privacy": "public"
+   }
+  }
  }
 ]
