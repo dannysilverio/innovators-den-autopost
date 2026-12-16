@@ -7191,5 +7191,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "posted_at": "2026-12-16T17:50-05:00",
+  "mode": "original",
+  "run_id": "20261216-2248-49924042571",
+  "story_id": "den-original-91424690-05b2-43d3-af76-c406061ac5f8",
+  "topic": "Food & Wine",
+  "title": "The Man Keeping Delmonico's Alive Just Opened a Sourdough Bakery in Washington Heights",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17970450075227093"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18001066425100802"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17951675379361419",
+     "18026211884971123"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApQwqHE4qxN9jqCbOf7RBXv\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18112013516629667"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "SUnwEtovxHE",
+    "privacy": "public"
+   }
+  }
  }
 ]
