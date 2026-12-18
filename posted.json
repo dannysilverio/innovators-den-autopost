@@ -7275,5 +7275,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-18",
+  "posted_at": "2026-12-18T09:05-05:00",
+  "mode": "original",
+  "run_id": "20261218-1403-50310492189",
+  "story_id": "den-original-0abd5859-a688-4a56-849e-f619a3ac8df2",
+  "topic": "Law",
+  "title": "A 12-Year-Old, a Subway Platform and the Question New York Keeps Asking",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18254290765313275"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17962768317263221"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18118825037163760",
+     "18156734326552017"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"APo3I_l0OHU-VMvkSGdHmHc\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18104625518409975"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "Me_IAKueevo",
+    "privacy": "public"
+   }
+  }
  }
 ]
