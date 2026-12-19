@@ -7317,5 +7317,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-19",
+  "posted_at": "2026-12-19T11:06-05:00",
+  "mode": "baseline",
+  "run_id": "20261219-1604-50508208609",
+  "story_id": "29a1cf2c-a050-4dc4-ac83-14fe5c39db65",
+  "topic": "Business Growth",
+  "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways - None Show The Prompt via @sejournal, @TaylorDanRW",
+  "source": "Search Engine Journal",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17973400770236096"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18119600411027024"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17906939766379166",
+     "18094787954262977"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AiGU3GqGZfNt5tkZC3phXqu\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18000363821840224"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "WTNE3xorYH0",
+    "privacy": "public"
+   }
+  }
  }
 ]
