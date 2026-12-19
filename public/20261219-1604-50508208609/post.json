@@ -1,0 +1,134 @@
+{
+ "kicker": "SEO WATCH",
+ "hook": "3 in 4 AI Mentions Skip the *Link* Entirely",
+ "dek": "Google, Bing and ChatGPT track AI visibility differently, and none show the prompt.",
+ "slides": [
+  {
+   "label": "What Happened",
+   "text": "Google added *AI click data* to Search Console on Dec. 1, and the industry instantly found huge gaps in what it tracks."
+  },
+  {
+   "label": "Google's Count",
+   "text": "GSC tracks clicks, impressions & CTR *only* when a user clicks a link inside AI Overviews or AI Mode."
+  },
+  {
+   "label": "Bing's Count",
+   "text": "Bing Webmaster Tools counts *citations*, logging when its engine pulls facts from your site to build an answer."
+  },
+  {
+   "label": "ChatGPT's Count",
+   "text": "ChatGPT's Business Hub only counts *direct mentions* that link back to your website, nothing broader."
+  },
+  {
+   "label": "The Catch",
+   "text": "A Google click, a Bing citation and a ChatGPT mention measure *different things*, so comparing them head to head is misleading."
+  },
+  {
+   "label": "Clock Is Ticking",
+   "text": "Search Console only keeps AI data for *16 months*, so you need to export it now to compare year over year."
+  },
+  {
+   "label": "The Real Blind Spot",
+   "text": "None show the *actual prompt* typed, and a Centium AI study found *3 in 4* AI brand mentions don't even link to your site."
+  },
+  {
+   "label": "Why It Matters",
+   "text": "For underrepresented founders building visibility online, incomplete AI data means guessing what's working, and real transparency usually needs regulatory pressure."
+  }
+ ],
+ "cta_line": "*Own your data* before it's gone.",
+ "question": "Rate Google's new AI reporting: 1 to 10?",
+ "first_comment": "Wild stat buried in here: 3 in 4 AI answers that name a brand don't even link to it. That's a lot of invisible exposure.",
+ "photo_subjects": [
+  "Google",
+  "Microsoft Bing",
+  "ChatGPT"
+ ],
+ "photo_caption": "Google Search Console's new AI click data, shown alongside Bing and ChatGPT reporting",
+ "seo_keyword": "Google AI click data",
+ "search_terms": [
+  "Google Search Console AI clicks",
+  "Bing AI citations",
+  "ChatGPT Business Hub mentions",
+  "AI visibility tracking",
+  "Centium AI study",
+  "AI prompt tracking",
+  "Google AI Overviews data"
+ ],
+ "hashtags": [
+  "#SEO",
+  "#AIOverviews",
+  "#GoogleSearchConsole",
+  "#ChatGPTSEO"
+ ],
+ "yt_title": "Google AI click data: 3 in 4 AI mentions skip the link",
+ "caption_threads": "Google just added AI click data to Search Console, but here's the problem: Google counts clicks, Bing counts citations, and ChatGPT only counts mentions that link to you. None show the actual prompt someone typed, and a new study found 3 in 4 AI answers that name a brand don't even link to it. Rate Google's new AI reporting: 1 to 10?",
+ "threads_topic": "SEO and Marketing",
+ "caption_tiktok": "Google AI click data dropped Dec 1, but Bing and ChatGPT count AI visibility totally differently, per Search Engine Journal. Rate it 1 to 10? #SEO #AIOverviews #GoogleSearchConsole #ChatGPTSEO #TheInnovatorsDen",
+ "caption_instagram": "Google's new AI click data landed in Search Console on Dec. 1, and marketers immediately found the gaps, per Search Engine Journal. Google counts clicks inside AI Overviews, Bing counts citations when it pulls facts from your site, and ChatGPT only counts mentions that link straight to your domain, so none of these tools agree on what visibility even means.\n\nHere's the kicker: a Centium AI study found 3 in 4 AI answers that name a brand never link to its website, and none of the platforms show the prompt a user typed. Search Console also only keeps this data 16 months, so year over year tracking means archiving it now.\n\nRate Google's new AI reporting: 1 to 10?\nSend this to a founder tracking their SEO numbers.\nFull story: link in bio.\n#SEO #AIOverviews #GoogleSearchConsole #ChatGPTSEO #TheInnovatorsDen",
+ "caption_reel": "Google AI click data just hit Search Console, but per Search Engine Journal, Bing counts citations and ChatGPT only counts linked mentions, so none of them match. A new study found 3 in 4 AI brand mentions skip the link entirely. Rate Google's new AI reporting: 1 to 10? Send this to a founder tracking their numbers. #SEO #AIOverviews #ChatGPTSEO #TheInnovatorsDen",
+ "caption_facebook": "Google just rolled out AI click data in Search Console, but per Search Engine Journal, it doesn't match up with how Bing or ChatGPT report AI visibility. Google counts clicks, Bing counts citations, and ChatGPT only counts mentions linking to your site. None of them show the actual prompt a user typed, and a new study found 3 in 4 AI answers that name a brand don't even link to it. Search Console also only keeps this data for 16 months before it's gone for good. Rate Google's new AI reporting: 1 to 10? #TheInnovatorsDen\n\nSource: Search Engine Journal https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
+ "caption_linkedin": "Google's new AI click data in Search Console sounds like progress, but per Search Engine Journal, it's only part of the picture.\n\nGoogle counts clicks inside AI Overviews. Bing counts citations when it pulls facts from your domain. ChatGPT only counts mentions that link back to your site. Three different metrics, three different stories, and none of them show the prompt a user actually typed.\n\nA Centium AI study found that 3 in 4 AI answers naming a brand skip the link entirely. That means your product can make the shortlist in someone's research and your analytics will show nothing. Add in the fact that Search Console only retains this data for 16 months, and teams reporting to leadership need to start archiving now.\n\nFor founders and operators without a big analytics budget, these blind spots make it harder to prove what's actually driving growth.\n\nRate Google's new AI reporting: 1 to 10?\n#SEO #AIOverviews #GoogleSearchConsole\n\nSource: Search Engine Journal https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
+ "story_id": "29a1cf2c-a050-4dc4-ac83-14fe5c39db65",
+ "topic": "Business Growth",
+ "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways - None Show The Prompt via @sejournal, @TaylorDanRW",
+ "source_name": "Search Engine Journal",
+ "source_url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
+ "writer": "claude",
+ "mode": "baseline",
+ "trend": null,
+ "photo": {
+  "path": "/home/runner/work/innovators-den-autopost/innovators-den-autopost/build/photo.jpg",
+  "credit": "Photo: Asoundd / CC BY-SA 4.0 via Wikimedia Commons",
+  "subject": "Google",
+  "caption": "Google Search Console's new AI click data, shown alongside Bing and ChatGPT reporting"
+ },
+ "platform_copy": {
+  "seo_keyword": "Google AI click data",
+  "youtube": {
+   "title": "Google AI click data: 3 in 4 AI mentions skip the link",
+   "description": "Google AI click data just hit Search Console, but per Search Engine Journal, Bing counts citations and ChatGPT only counts linked mentions, so none of them match.\n\nGoogle just rolled out AI click data in Search Console, but per Search Engine Journal, it doesn't match up with how Bing or ChatGPT report AI visibility. Google counts clicks, Bing counts citations, and ChatGPT only counts mentions linking to your site. None of them show the actual prompt a user typed, and a new study found 3 in 4 AI answers that name a brand don't even link to it. Search Console also only keeps this data for 16 months before it's gone for good. Rate Google's new AI reporting: 1 to 10?\n\nSource: Search Engine Journal https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/\n\nFull story: https://theinnovatorsden.net\n\nThe Innovators Den covers culture, food, music, business and the people building what's next. The Margin is our Business Growth series. Subscribe for more.\n\n#SEO #AIOverviews #GoogleSearchConsole #Shorts #TheInnovatorsDen",
+   "tags": [
+    "Google AI click data",
+    "Google Search Console AI clicks",
+    "Bing AI citations",
+    "ChatGPT Business Hub mentions",
+    "AI visibility tracking",
+    "Centium AI study",
+    "AI prompt tracking",
+    "Google AI Overviews data",
+    "Google Bing & ChatGPT Count AI Visibility 3 Different Ways",
+    "SEO",
+    "AI Overviews",
+    "Google Search Console",
+    "Chat GPTSEO",
+    "The Innovators Den",
+    "The Margin"
+   ],
+   "category_id": "22"
+  },
+  "threads": {
+   "text": "Google just added AI click data to Search Console, but here's the problem: Google counts clicks, Bing counts citations, and ChatGPT only counts mentions that link to you. None show the actual prompt someone typed, and a new study found 3 in 4 AI answers that name a brand don't even link to it. Rate Google's new AI reporting: 1 to 10?",
+   "topic": "SEO and Marketing"
+  },
+  "tiktok": {
+   "caption": "Google AI click data dropped Dec 1, but Bing and ChatGPT count AI visibility totally differently, per Search Engine Journal. Rate it 1 to 10? #SEO #AIOverviews #GoogleSearchConsole #ChatGPTSEO #TheInnovatorsDen"
+  },
+  "rumble": {
+   "title": "Google AI click data: 3 in 4 AI mentions skip the link",
+   "description": "Google AI click data just hit Search Console, but per Search Engine Journal, Bing counts citations and ChatGPT only counts linked mentions, so none of them match.\n\nGoogle just rolled out AI click data in Search Console, but per Search Engine Journal, it doesn't match up with how Bing or ChatGPT report AI visibility. Google counts clicks, Bing counts citations, and ChatGPT only counts mentions linking to your site. None of them show the actual prompt a user typed, and a new study found 3 in 4 AI answers that name a brand don't even link to it. Search Console also only keeps this data for 16 months before it's gone for good. Rate Google's new AI reporting: 1 to 10?\n\nSource: Search Engine Journal https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/\n\nFull story: https://theinnovatorsden.net\n\nThe Innovators Den covers culture, food, music, business and the people building what's next. The Margin is our Business Growth series. Subscribe for more.\n\n#SEO #AIOverviews #GoogleSearchConsole #TheInnovatorsDen",
+   "tags": "Google AI click data, Google Search Console AI clicks, Bing AI citations, ChatGPT Business Hub mentions, AI visibility tracking, Centium AI study, AI prompt tracking, Google AI Overviews data, Google Bing & ChatGPT Count AI Visibility 3 Different Ways, SEO, AI Overviews, Google Search Console, Chat GPTSEO, The Innovators Den, The Margin",
+   "category_hint": "Business Growth"
+  },
+  "linkedin": {
+   "text": "Google's new AI click data in Search Console sounds like progress, but per Search Engine Journal, it's only part of the picture.\n\nGoogle counts clicks inside AI Overviews. Bing counts citations when it pulls facts from your domain. ChatGPT only counts mentions that link back to your site. Three different metrics, three different stories, and none of them show the prompt a user actually typed.\n\nA Centium AI study found that 3 in 4 AI answers naming a brand skip the link entirely. That means your product can make the shortlist in someone's research and your analytics will show nothing. Add in the fact that Search Console only retains this data for 16 months, and teams reporting to leadership need to start archiving now.\n\nFor founders and operators without a big analytics budget, these blind spots make it harder to prove what's actually driving growth.\n\nRate Google's new AI reporting: 1 to 10?\n#SEO #AIOverviews #GoogleSearchConsole\n\nSource: Search Engine Journal"
+  },
+  "instagram": {
+   "collaborators": [
+    "formerlyknownashashtag",
+    "mr_a_plus",
+    "wstudiosnj"
+   ]
+  }
+ }
+}
