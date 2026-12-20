@@ -7359,5 +7359,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "posted_at": "2026-12-20T09:05-05:00",
+  "mode": "original",
+  "run_id": "20261220-1403-50634516896",
+  "story_id": "den-original-c807efcb-0d4d-56f3-abd3-f397bc40a7d3",
+  "topic": "Sports",
+  "title": "Handball Is New York's Game: The History of One-Wall, From Coney Island to Every Park",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18199449226407930"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18241641568324898"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18085620224738443",
+     "18128193325932188"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AvdefMAIOvh1fA-pO_d4yKZ\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18185932354436997"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "H0iVy8N3COY",
+    "privacy": "public"
+   }
+  }
  }
 ]
