@@ -7443,5 +7443,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-20",
+  "posted_at": "2026-12-20T13:05-05:00",
+  "mode": "original",
+  "run_id": "20261220-1803-50660170727",
+  "story_id": "den-original-435e04d2-16b9-4fa8-bf90-00c7ffc1629e",
+  "topic": "Culture",
+  "title": "The Innovators Den, Chapter Two: What We're Building Next",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17915851977598203"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17883546438564790"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18059333813811269",
+     "18102054338123332"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ao90-O-KwsDX88eSbBfYvaA\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18051380555837126"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "pNIpAQvs71g",
+    "privacy": "public"
+   }
+  }
  }
 ]
