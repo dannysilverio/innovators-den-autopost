@@ -7527,5 +7527,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "posted_at": "2026-12-21T17:40-05:00",
+  "mode": "manual",
+  "run_id": "20261221-2238-50915999840",
+  "story_id": "den-nike-kevin-durant-20261221",
+  "topic": "Sports",
+  "title": "Nike Gave Kevin Durant a Lifetime Deal. It Lasted Three Years and Eight Months.",
+  "source": "The Innovators Den",
+  "writer": "manual",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18028785077716395"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18142074229646526"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18107428793057005",
+     "17939489541142411"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AhCZCWzfE9DugHsnIHljctd\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17986374624188408"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "ffT6RbD0nks",
+    "privacy": "public"
+   }
+  }
  }
 ]
