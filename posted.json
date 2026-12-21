@@ -7485,5 +7485,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "posted_at": "2026-12-21T11:06-05:00",
+  "mode": "baseline",
+  "run_id": "20261221-1603-50840584493",
+  "story_id": "bd591974-bdc6-4d1d-9d78-f234a3fde869",
+  "topic": "Culture",
+  "title": "Black Friday: Shop 42 Black And Brown Women-Owned Holiday Gifts From The New Voices Family",
+  "source": "Essence",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18083864756741372"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17892048708623385"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17880663006635969",
+     "18068659559799789"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ARg6nCjJbqGNhnseXCPOQeF\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17922798351521099"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "K70euQFzXIc",
+    "privacy": "public"
+   }
+  }
  }
 ]
