@@ -7569,5 +7569,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "posted_at": "2026-12-22T13:07-05:00",
+  "mode": "original",
+  "run_id": "20261222-1804-51130139332",
+  "story_id": "den-original-47c2896b-2b2c-4722-9cfe-7b1b779b2ebc",
+  "topic": "Food & Wine",
+  "title": "No Gas Line, Two Burners: How Tobal\u00e1 Brought Oaxaca to the Bronx",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17961491208302346"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17981056923172342"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18198570643408020",
+     "18015876137770929"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ank5AHi1Rh8NQ1tubIfpvi4\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18125017976062880"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "06VbGLUFlB0",
+    "privacy": "public"
+   }
+  }
  }
 ]
