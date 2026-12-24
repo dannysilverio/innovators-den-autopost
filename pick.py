@@ -6,8 +6,8 @@ template fallback is used so the run never posts nothing.
 """
 import json, os, re, html, sys, pathlib, datetime as dt, urllib.request, urllib.parse
 
-API = os.environ.get("DEN_API", "https://innovators-den-news--danny449.replit.app/api")
-APP_LINK = os.environ.get("DEN_APP_LINK", "https://innovators-den-news--danny449.replit.app/web/")
+API = os.environ.get("DEN_API", "https://theinnovatorsden.net/api")  # moved off Replit (offline since Dec 24, 2026)
+APP_LINK = os.environ.get("DEN_APP_LINK", "https://theinnovatorsden.net/")
 MODEL = os.environ.get("ANTHROPIC_MODEL") or "claude-sonnet-5"
 ROOT = pathlib.Path(__file__).parent
 STATE, POSTED = ROOT / "state.json", ROOT / "posted.json"
@@ -39,12 +39,25 @@ def load(p, default):
     try: return json.loads(p.read_text())
     except Exception: return default
 
+def title_key(t):
+    return re.sub(r"[^a-z0-9]+", " ", clean(t).lower()).strip()
+
+def posted_titles():
+    """Story ids can differ between the old Replit feed and the site, so titles also guard against repeats."""
+    return {title_key(p.get("title", "")) for p in load(POSTED, []) if not p.get("dry_run")}
+
+def skip(a, used, titles):
+    """Den originals (evergreen lists, artist explainers) are paced by originals.py, never by the news rotation."""
+    return (a.get("status") != "approved" or a.get("isSponsored") or a["id"] in used
+            or a.get("sourceName") == "The Innovators Den" or title_key(a["title"]) in titles)
+
 def candidates(topic, used):
+    titles = posted_titles()
     arts = get(f"{API}/articles?status=approved&topic={urllib.parse.quote(topic)}")
     now = dt.datetime.now(dt.timezone.utc)
     out = []
     for a in arts:
-        if a.get("status") != "approved" or a.get("isSponsored") or a["id"] in used: continue
+        if skip(a, used, titles): continue
         try: age = (now - dt.datetime.fromisoformat(a["createdAt"].replace("Z", "+00:00"))).total_seconds() / 3600
         except Exception: continue
         title, body = clean(a["title"]), clean(a.get("content") or a.get("summary"))

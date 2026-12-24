@@ -12,7 +12,7 @@ import pick as P
 import viral as V
 
 ET = ZoneInfo("America/New_York")
-TOPICS = ["Innovation", "Art", "Culture", "Music", "Business Growth", "Sports", "Dining", "Health",
+TOPICS = ["Innovation", "Art", "Culture", "Music", "Business Growth", "Sports", "Dining", "Food & Wine", "Health",
           "Travel", "Astrology", "Law", "Finance", "Spotlight"]
 TREND_MIN = int(os.environ.get("TREND_MIN_SCORE") or 7)      # 1-10, how hard a story must be trending for a 2nd post that day
 BASELINE_DAYS = {0, 1, 2, 3, 4, 5, 6}                         # every day (growth mode: daily posting)
@@ -46,9 +46,9 @@ def den_pool(used):
     """Fresh stories (36h) from the Den feed across all topics, titles only, for the trend check."""
     arts = P.get(f"{P.API}/articles?status=approved")
     now = dt.datetime.now(dt.timezone.utc)
-    pool = []
+    pool, titles = [], P.posted_titles()
     for a in arts:
-        if a.get("status") != "approved" or a.get("isSponsored") or a["id"] in used or a.get("topic") not in TOPICS: continue
+        if P.skip(a, used, titles) or a.get("topic") not in TOPICS: continue
         try: age = (now - dt.datetime.fromisoformat(a["createdAt"].replace("Z", "+00:00"))).total_seconds() / 3600
         except Exception: continue
         title = P.clean(a["title"])
