@@ -7737,5 +7737,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-25",
+  "posted_at": "2026-12-25T13:06-05:00",
+  "mode": "trending",
+  "run_id": "20261225-1804-51825797477",
+  "story_id": "c0617ba6-d386-4212-8ee9-ddc8865843fc",
+  "topic": "Sports",
+  "title": "Jake Paul vows to return after knockout loss",
+  "source": "ESPN",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18369419131221836"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18018500846761632"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18126330859964342",
+     "18228852406344996"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A81M8UMrx2Oj6gSgPTB5nm4\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18041689592886276"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "JgXUAOGPNzg",
+    "privacy": "public"
+   }
+  }
  }
 ]
