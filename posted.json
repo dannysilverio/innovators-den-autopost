@@ -7947,5 +7947,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "posted_at": "2026-12-27T13:06-05:00",
+  "mode": "trending",
+  "run_id": "20261227-1804-52148971191",
+  "story_id": "3df665f8-9056-4467-9154-44cc69320601",
+  "topic": "Art",
+  "title": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
+  "source": "Variety",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18087461411361069"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18108486638425478"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17983399776170982",
+     "18060050003612408"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A8vPKtiWHoA-eklOj1yEWCz\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18346441012279997"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "5zESSXwjBQo",
+    "privacy": "public"
+   }
+  }
  }
 ]
