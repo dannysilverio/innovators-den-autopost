@@ -110,7 +110,7 @@ Turn this news story into an Instagram carousel (up to 10 slides total) plus cap
  "cta_line": "punchy closing line, max 40 characters, one phrase in *asterisks*",
  "question": "max 90 characters. ONE low-effort question specific to this story that people can answer in 1 to 5 words. Rotate formats: this-or-that ('Smart move or big mistake? One word.'), prediction ('Will this last 5 years? Yes or no.'), rate it ('Rate this 1 to 10.'), your experience, fill-in-the-blank, or a respectful hot take ('Unpopular opinion: this is overdue. Agree?'). Never generic like 'Thoughts?' or 'What do you think?'",
  "first_comment": "the Den's own first comment under the post, max 150 characters: either one extra surprising fact from the article or a follow-up question that invites replies. Conversational, no hashtags, no links",
- "photo_subjects": ["exact English Wikipedia article title of the main person, group, company, team or place in the story, best first", "up to 2 more fallbacks, e.g. the company or city"],
+ "photo_subjects": ["exact English Wikipedia article title of the person, group, company, team or place the COVER HEADLINE is about, best first", "up to 2 more fallbacks that are just as directly tied to that same headline. For a film, show, album or game name its lead actor, director or artist (posters can't be used), and never someone from a different title that the article also mentions"],
  "photo_caption": "max 70 characters naming who or what would be pictured, using only facts from the article",
 {viral_schema}
  "caption_instagram": "120-180 words. First sentence restates the hook and naturally contains the 2-3 keywords people would search for this story (names, company, topic), because Instagram search ranks caption keywords. 3 short paragraphs. End with the question, then one share prompt that names who should get it (e.g. 'Send this to a founder who needs to see it.'), then 'Full story: link in bio.' then the hashtags list and #TheInnovatorsDen (5 hashtags total at most, Instagram's hard cap)",
@@ -194,6 +194,38 @@ def _llm(story, feedback=None, previous=None):
     # Newer models may return thinking blocks first; use only the text blocks.
     text = "".join(b.get("text", "") for b in res["content"] if b.get("type") == "text")
     return json.loads(text[text.find("{"): text.rfind("}") + 1])
+
+COVER_PROMPT = """You are the photo editor at The Innovators Den. One photo of a person, team, company or place will fill the cover behind this headline:
+
+Headline: {hook}
+Subhead: {dek}
+
+Suggested subjects, in order: {subjects}
+
+Article:
+{body}
+
+A reader must see the photo and the headline together and find them obviously about the same thing. Reject any subject that belongs to a different film, company, team or event the article also mentions (example: a star of a rival movie on a story about another movie's box office).
+Film, show, album and game titles have no usable photo, so replace them with their lead actor, director or artist, only if you are certain that person is in or made that exact title.
+Return ONLY JSON: {"subjects": [{"title": "exact English Wikipedia article title", "caption": "max 70 characters saying who or what this is and the tie to the headline"}]}
+List up to 3, best first. Return an empty list if nothing fits: a text cover is better than the wrong photo."""
+
+def cover_subjects(copy, story):
+    """Check the cover photo picks against the headline before any photo is looked up.
+    Returns [{"title", "caption"}]. If the check can't run, keeps only subjects named in the headline itself."""
+    subs = [s for s in copy.get("photo_subjects") or [] if isinstance(s, str) and s]
+    hook = (copy.get("hook") or "").replace("*", "")
+    try:
+        msg = (COVER_PROMPT.replace("{hook}", hook).replace("{dek}", copy.get("dek") or "")
+               .replace("{subjects}", json.dumps(subs, ensure_ascii=False)).replace("{body}", (story.get("body") or "")[:6000]))
+        res = post_anthropic({"model": MODEL, "max_tokens": 4000, "messages": [{"role": "user", "content": msg}]})
+        text = "".join(b.get("text", "") for b in res["content"] if b.get("type") == "text")
+        picks = json.loads(text[text.find("{"): text.rfind("}") + 1])["subjects"]
+        return [{"title": p["title"], "caption": scrub(p.get("caption") or p["title"])} for p in picks if p.get("title")][:3]
+    except Exception as e:
+        print(f"cover photo check failed ({e}), keeping only subjects named in the headline")
+        flat = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+        return [{"title": s, "caption": s} for s in subs if f" {flat(s)} " in f" {flat(hook)} "]
 
 def fallback(story):
     """No-AI backup: tells the story in order using the article's own sentences, up to 8 slides."""

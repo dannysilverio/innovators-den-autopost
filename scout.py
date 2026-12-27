@@ -228,9 +228,10 @@ def main():
             "mode": mode, "trend": trend}
     try:
         from photo import find_photo
-        ph = find_photo(copy.get("photo_subjects") or [], OUT / "photo.jpg")
+        picks = P.cover_subjects(copy, story)  # drops anyone who isn't tied to the headline
+        ph = find_photo([p["title"] for p in picks], OUT / "photo.jpg")
         if ph:
-            ph["caption"] = copy.get("photo_caption") or ph["subject"]
+            ph["caption"] = next(p["caption"] for p in picks if p["title"] == ph["subject"])
             post["photo"] = ph
             say(f"cover photo: {ph['subject']} ({ph['credit']})")
         else:

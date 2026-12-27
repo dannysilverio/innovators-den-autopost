@@ -382,6 +382,15 @@ def main():
                 results[f"instagram_delete_{mid}"] = {"ok": True, **r}; print(f"instagram: deleted {mid} {r}")
             except Exception as e:
                 results[f"instagram_delete_{mid}"] = {"ok": False, "error": str(e)[:400]}; print(f"instagram: delete {mid} FAILED {e}")
+    # Same idea for Threads: "th_delete": [media ids]. Needs the threads_delete permission;
+    # a failure is logged and never blocks the new post.
+    if post.get("th_delete") and not DRY:
+        for mid in post["th_delete"]:
+            try:
+                r, _ = http("DELETE", f"{TH_BASE}/{mid}?access_token={os.environ['THREADS_ACCESS_TOKEN']}")
+                results[f"threads_delete_{mid}"] = {"ok": True, **r}; print(f"threads: deleted {mid} {r}")
+            except Exception as e:
+                results[f"threads_delete_{mid}"] = {"ok": False, "error": str(e)[:400]}; print(f"threads: delete {mid} FAILED {e}")
     only = set(post.get("only") or [])  # a re-post can go to just some platforms, e.g. ["instagram"]
     for name, fn, arg in jobs:
         if only and name not in only: continue
