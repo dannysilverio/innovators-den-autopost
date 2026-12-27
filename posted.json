@@ -7989,5 +7989,59 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "posted_at": "2026-12-27T13:20-05:00",
+  "mode": "manual",
+  "run_id": "20261227-1818-52150953584",
+  "story_id": "3df665f8-9056-4467-9154-44cc69320601",
+  "topic": "Art",
+  "title": "Box Office: \u2018Avengers: Doomsday\u2019 Dominates With $118 Million Over Christmas Weekend, \u2018Jumanji: Open World\u2019 Launches to $56 Million",
+  "source": "Variety",
+  "writer": "manual",
+  "dry_run": false,
+  "results": {
+   "instagram_delete_18087461411361069": {
+    "ok": false,
+    "error": "DELETE https://graph.instagram.com/v21.0/18087461411361069 -> 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '18087461411361069' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"ArH_acjh55Dq9upMyE5teHF\"}}"
+   },
+   "instagram_delete_17983399776170982": {
+    "ok": false,
+    "error": "DELETE https://graph.instagram.com/v21.0/17983399776170982 -> 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '17983399776170982' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AX_E9tmJax7gOIzOyz-wWbZ\"}}"
+   },
+   "instagram_delete_18060050003612408": {
+    "ok": false,
+    "error": "DELETE https://graph.instagram.com/v21.0/18060050003612408 -> 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '18060050003612408' does not exist, cannot be loaded due to missing permissions, or does not support this operation\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AOfxa44pYo1rtRpPFFfOM1a\"}}"
+   },
+   "threads_delete_18346441012279997": {
+    "ok": false,
+    "error": "DELETE https://graph.threads.net/v1.0/18346441012279997 -> 403: {\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"THApiException\",\"fbtrace_id\":\"Az88hT-3-e3sbSVMKqxJDRW\"}}"
+   },
+   "instagram": {
+    "ok": true,
+    "id": "18132753407300064"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18127031296737369"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18138188320748240",
+     "18219552382367248"
+    ]
+   },
+   "threads": {
+    "ok": true,
+    "id": "18121097846138029"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "Xm4xkJw4t18",
+    "privacy": "public"
+   }
+  }
  }
 ]
