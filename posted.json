@@ -7905,5 +7905,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-27",
+  "posted_at": "2026-12-27T09:07-05:00",
+  "mode": "trending",
+  "run_id": "20261227-1404-52119380050",
+  "story_id": "d08e220e-389e-47d7-9cbe-bc427dc6c295",
+  "topic": "Music",
+  "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+  "source": "Rolling Stone",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18107998115539106"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18043067009847040"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18146868313620035",
+     "18159674263534250"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AD4viq1yXTx94CZG5ETomB_\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18207132913380149"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "0rtimRtBz_8",
+    "privacy": "public"
+   }
+  }
  }
 ]
