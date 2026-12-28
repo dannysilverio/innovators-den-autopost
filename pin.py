@@ -83,7 +83,8 @@ def render(url, out, title=None, label=None, photo_url=None):
     label = label or s["topic"] or "The Innovators Den"
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        try: b = p.chromium.launch()
+        except Exception: b = p.chromium.launch(executable_path="/usr/bin/google-chrome")   # Claude's workspace
         pg = b.new_page(viewport={"width": 1000, "height": 1500})
         pg.set_content(build_html(title, label, s["photo"]), wait_until="networkidle")
         pg.wait_for_timeout(600)

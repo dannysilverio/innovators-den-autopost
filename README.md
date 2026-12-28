@@ -23,6 +23,9 @@ Each run checks theinnovatorsden.net for Den originals (bylined By The Innovator
 ### Daily batch (added Dec 28, 2026)
 `daily_batch.json` lists stories that are already live and whose carousels go out one a day, in order (`skip_weekdays` leaves days out, `paused` stops it). While any are left, the weekly evergreen list slot waits; it resumes by itself after the last one. Titles under `expired` never get a carousel because their date passed.
 
+### LinkedIn, Facebook, TikTok and Pinterest (added Dec 28, 2026)
+A daily scheduled task in Claude ("Den carousel cross-post", 1:14pm ET) runs `crosspost.py plan`, schedules what it lists in Metricool, and logs each one with `crosspost.py done`. `crosspost/log.json` is the record, so nothing goes out twice.
+
 ## Scheduled Den originals (manual queue)
 Drop hand-written posts in `manual/queue/` as JSON (same shape as files in `manual/done/`) with a `post_at` time in ET, e.g. `"post_at": "2026-10-31T10:55:00-04:00"`. Each run posts the earliest due file (one per run) and moves it to `manual/done/`. While any queued post is still scheduled, the trend desk pauses, so only the queue posts. A single `manual/post.json` still goes out on the next run, ahead of the queue.
 
