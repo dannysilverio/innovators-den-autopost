@@ -8185,5 +8185,34 @@
     "dry_run": true
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "posted_at": "2026-12-28T17:45-05:00",
+  "mode": "original",
+  "run_id": "20261228-2245-52401265241",
+  "story_id": "den-original-a33317fb-e7c3-5508-b501-2528474f51bc",
+  "topic": "Business Growth",
+  "title": "Sixteen States Get a Raise on January 1. New York Isn't One of Them",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": true,
+  "results": {
+   "instagram": {
+    "dry_run": true
+   },
+   "instagram_stories": {
+    "dry_run": true
+   },
+   "facebook": {
+    "dry_run": true
+   },
+   "threads": {
+    "dry_run": true
+   },
+   "youtube": {
+    "dry_run": true
+   }
+  }
  }
 ]
