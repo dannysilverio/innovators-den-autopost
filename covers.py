@@ -255,8 +255,8 @@ def signage(post):
 .pic{width:1080px;height:796px;overflow:hidden;border-top:8px solid;border-bottom:8px solid}.pic img{width:100%;height:100%;object-fit:cover;display:block}
 .box{padding:14px 56px 0;height:356px;display:flex;flex-direction:column;justify-content:center}
 .k{align-self:flex-start;background:#FF4D7E;color:#000;font-family:Inter;font-weight:900;font-size:24px;letter-spacing:.14em;padding:8px 16px;margin:-46px 0 16px;text-transform:uppercase;position:relative}
-h1{font-family:Anton;font-weight:400;line-height:1.14;color:#fff;text-transform:uppercase}
-h1 em{font-style:normal;background:#FFE600;color:#000;padding:0 12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1{font-family:Anton;font-weight:400;line-height:1.2;color:#fff;text-transform:uppercase}
+h1 em{font-style:normal;background:linear-gradient(180deg,transparent 14%,#FFE600 14%,#FFE600 88%,transparent 88%);color:#000;padding:0 12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .d{font-family:Inter;font-weight:600;font-size:29px;line-height:1.32;color:#ddd;margin-top:14px}
 .foot{position:absolute;left:56px;right:56px;bottom:34px;display:flex;justify-content:space-between;align-items:center;font-family:Inter;font-weight:600;font-size:17px;color:#aaa}
 .sw{background:#FFE600;color:#000;padding:13px 26px;border-radius:999px;font-weight:900;font-size:20px;letter-spacing:.1em}"""

@@ -205,6 +205,35 @@ import viral as V
 PROMPT = PROMPT.replace("{viral_schema}", V.SCHEMA).replace("{viral_rules}", V.RULES)
 
 
+CHECK = """You are the fact-checker for The Innovators Den. Below are a story and the carousel copy written from it. Check EVERY claim in the copy (hook, dek, slides, question, comments, titles and every caption) against the story, one by one: numbers, dates, prices, names, places, comparisons ("higher than", "past", "first", "only", "most") and causes.
+A claim is wrong if the story does not say it, if it is only true for part of what it names (for example one city but not another), or if it drops a limit the story gives. Fix each wrong or overstated claim with the smallest rewording that makes it match the story, keeping the voice and the length limits. Leave correct lines exactly as they are.
+Return ONLY the full corrected JSON, same keys, plus "fact_fixes": a list of short notes on what you changed (empty list if nothing).
+
+STORY:
+{body}
+
+COPY:
+{copy}
+"""
+
+
+def fact_check(c, story, ask):
+    """Second read of the copy against the story. If it fails twice, nothing posts on this run (the caller retries later)."""
+    prompt = CHECK.replace("{copy}", json.dumps(c, ensure_ascii=False)).replace("{body}", story["body"])
+    for n in range(2):
+        try:
+            fixed = ask([{"role": "user", "content": prompt}])
+            notes = fixed.pop("fact_fixes", [])
+            missing = [k for k in c if k not in fixed]
+            if missing or len(fixed["slides"]) < 3: raise ValueError(f"missing {missing}")
+            if len(P.validate(fixed)) > len(P.validate(c)): raise ValueError(f"broke the format: {P.validate(fixed)}")
+            print("fact check:", notes or "no changes")
+            return fixed
+        except Exception as e:
+            print("fact check retry:", e)
+    raise RuntimeError("fact check did not finish")
+
+
 def write_copy(story):
     url = story.get("sourceUrl") or SITE
     brand = SUB_BRAND.get(story.get("topic"), "THE INNOVATORS DEN")
@@ -226,6 +255,7 @@ def write_copy(story):
         c2 = ask(msgs + [{"role": "assistant", "content": json.dumps(c)},
                          {"role": "user", "content": "Fix these problems and return the full corrected JSON only: " + "; ".join(probs)}])
         c = c2 if len(P.validate(c2)) < len(probs) else c
+    c = fact_check(c, story, ask)
     c["slides"] = P.fit(c["slides"])
     c = P.scrub(c)
     for k in [k for k in c if k.startswith("caption_")]:
