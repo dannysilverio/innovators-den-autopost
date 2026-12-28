@@ -20,6 +20,9 @@ Every 2 hours (9am to 9pm ET), cron-job.org wakes the GitHub workflow and Claude
 ## Every Den story gets a carousel (automatic)
 Each run checks theinnovatorsden.net for Den originals (bylined By The Innovators Den). Any story published in the last 7 days that hasn't had a carousel yet is written up by Claude in the story's own voice, rendered in the Den template with the story's featured image on the cover, and posted on that run, ahead of the queue and the trend desk. One per run, so several new stories post 2 hours apart. `originals.json` lists every story already handled, so nothing posts twice; stories that already have a hand-made carousel (same title in `manual/`) are skipped. Stories published overnight post at the 9am run.
 
+### Daily batch (added Dec 28, 2026)
+`daily_batch.json` lists stories that are already live and whose carousels go out one a day, in order (`skip_weekdays` leaves days out, `paused` stops it). While any are left, the weekly evergreen list slot waits; it resumes by itself after the last one. Titles under `expired` never get a carousel because their date passed.
+
 ## Scheduled Den originals (manual queue)
 Drop hand-written posts in `manual/queue/` as JSON (same shape as files in `manual/done/`) with a `post_at` time in ET, e.g. `"post_at": "2026-10-31T10:55:00-04:00"`. Each run posts the earliest due file (one per run) and moves it to `manual/done/`. While any queued post is still scheduled, the trend desk pauses, so only the queue posts. A single `manual/post.json` still goes out on the next run, ahead of the queue.
 

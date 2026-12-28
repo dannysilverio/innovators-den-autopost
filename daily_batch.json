@@ -1,0 +1,145 @@
+{
+ "note": "Danny, Dec 28, 2026: these stories are all live on the site and their carousels go out slowly, one a day, in this order. While any are left, the one-a-week evergreen list slot waits. When the last one posts, the Wednesday slot resumes by itself. To pause, set paused to true. skip_weekdays 2 = Wednesday, because Metricool already has a list carousel scheduled every Wednesday at 8:30am through Feb 3, 2027.",
+ "paused": false,
+ "stories": [
+  {
+   "id": "a33317fb-e7c3-5508-b501-2528474f51bc",
+   "title": "Sixteen States Get a Raise on January 1. New York Isn't One of Them"
+  },
+  {
+   "id": "52a599e1-7486-5408-8b3b-8ffe8bb1dc97",
+   "title": "2027 Calendar: 21 Dates New Yorkers Should Put in the Phone Tonight"
+  },
+  {
+   "id": "b2dd9f8f-4f8b-588d-95f7-acd62fad8f78",
+   "title": "2027 Sports Calendar: 12 Dates to Block Off Before Somebody Plans a Wedding"
+  },
+  {
+   "id": "b4a5a5ac-4737-5d01-a321-9f0b420130f9",
+   "title": "The 2027 Full Moon Calendar: 12 Moons, 3 Mercury Retrogrades and What to Do With Them"
+  },
+  {
+   "id": "e6b1b639-6786-5a86-aa27-58c0f12eb750",
+   "title": "Nobody Taught Us This: Roth IRA vs. 401(k), in 12 Plain Answers"
+  },
+  {
+   "id": "f655353a-8cf8-54a3-b448-e268160ec1c5",
+   "title": "Sleepmaxxing, Sorted: 6 Habits That Work and 3 to Leave on TikTok"
+  },
+  {
+   "id": "a0db00dc-8d26-5ba6-b973-e64875effd80",
+   "title": "12 Hot Chocolates in NYC That Make the Cold Worth It"
+  },
+  {
+   "id": "c1013cb1-88f5-5cec-89a0-43096844d089",
+   "title": "Will It Fit? Carry-On Sizes for 9 Airlines, in One Place"
+  },
+  {
+   "id": "1505af06-5f07-571f-bbb8-e7e72a308324",
+   "title": "Best Bagels in NYC: 12 Shops, All Five Boroughs, No Toasting Lecture"
+  },
+  {
+   "id": "7c1c50fb-c054-50b5-91b7-e156642f0801",
+   "title": "Who Is Ya Ice Dilan? Cuban Reparto Artist Behind \"Dichavate\", Explained"
+  },
+  {
+   "id": "db1e0cef-083a-53d9-9783-74694af1e1a2",
+   "title": "Your Taxes Already Paid for This. 9 Free Things New Yorkers Forget to Claim"
+  },
+  {
+   "id": "fd539220-1fa3-5328-a1f6-9b3e65e180ba",
+   "title": "The Best Museum in New York Costs $3 and Never Closes. 12 Subway Stations to See"
+  },
+  {
+   "id": "ec47377e-a9b4-50d6-afb4-7a1837a53fcb",
+   "title": "New to Bad Bunny? Start With These 9 Songs"
+  },
+  {
+   "id": "47e841db-a08e-518e-887e-12042e7236a0",
+   "title": "12 Tenant Rights Every New Yorker Should Know, From Heat to Housing Court"
+  },
+  {
+   "id": "e80c5902-3a53-5917-bd5a-196a31229f16",
+   "title": "The Best and Worst Drinks for Your Heart, From the Tap to the Energy Drink"
+  },
+  {
+   "id": "fdf76036-334b-58f1-ba2a-3a76ae8adf2a",
+   "title": "12 People the Bronx Gave the World, and the World Still Owes Us"
+  },
+  {
+   "id": "e5abc6c4-7c34-5556-9700-b6c4842255af",
+   "title": "It's a Cake, It's Called a Cookie, and Nobody Agrees Which Side to Eat First"
+  },
+  {
+   "id": "50e47648-bf27-5c0b-867c-fdcb40839f8d",
+   "title": "When to Go: The Right Month for the 12 Trips Everybody Keeps Googling"
+  },
+  {
+   "id": "6eab5a59-ee12-5393-9eb0-2585a70516b4",
+   "title": "12 First-Time Homebuyer Programs in New York, From NYC HomeFirst to SONYMA"
+  },
+  {
+   "id": "54b4c04b-64b1-5770-9dd5-763836cd5546",
+   "title": "9 NYC Bowling Alleys, and What a Night Costs at Each One"
+  },
+  {
+   "id": "d4c1a7d8-4059-5e85-a74b-92257a7424f3",
+   "title": "How to Get Rid of Google's AI Overview: 6 Ways to Get the Plain Links Back"
+  },
+  {
+   "id": "90767fb9-04a6-5634-8ad8-2407d1098436",
+   "title": "Who Is Benja Valencia? Chilean Reggaeton Artist Behind \"La Playa\", Explained"
+  },
+  {
+   "id": "69734644-347c-5156-aeee-d0e9389b526d",
+   "title": "12 NYC Small Business Grants and How to Apply, From the Bronx to Queens"
+  },
+  {
+   "id": "0624c364-7cb1-5967-8b42-c4ebb5e93cf3",
+   "title": "9 NYC Record Stores Where Somebody Behind the Counter Knows More Than You"
+  },
+  {
+   "id": "69476bfc-fc26-530f-9951-d043fec15643",
+   "title": "Cholesterol Numbers Explained: 12 Things to Know About LDL, HDL, Triglycerides"
+  },
+  {
+   "id": "f4a80193-b821-5c41-b40a-ff25e1ec2e8b",
+   "title": "Before You Hand Anybody a Deposit: 12 Checks for Hiring a Contractor in NYC"
+  },
+  {
+   "id": "421fa07a-e5ea-5b7f-ad21-efe7f51a85ee",
+   "title": "12 Best Rooftop Bars in Miami, From Brickell and Wynwood to South Beach"
+  },
+  {
+   "id": "f112cbf7-9145-5ca8-9736-24874acab95a",
+   "title": "Before You Buy a Cheap Phone, Check These 6 Things"
+  },
+  {
+   "id": "df51ae56-2bcd-58cb-a1b5-640ad058e658",
+   "title": "12 Free and Low-Cost Mental Health Resources in NYC, From 988 to Teen Therapy"
+  },
+  {
+   "id": "91478d62-6932-5dc4-93a7-ce151b22d69d",
+   "title": "Who Is Don Pablo Mures? Panamanian Urbano Artist Behind \"Bandalo\", Explained"
+  },
+  {
+   "id": "9d899fe2-fd97-57ba-87c7-ca20e79517a2",
+   "title": "Colon Cancer Screening at 45: 12 Questions Answered, From Tests to Cost"
+  },
+  {
+   "id": "c2748891-8be2-54d5-9510-66f9518e5804",
+   "title": "12 Best Hookah Lounges in Tampa, From Ybor City to Temple Terrace and St. Pete"
+  },
+  {
+   "id": "79714b69-8105-5cfc-9e7b-cc562d4e5d86",
+   "title": "12 Best Rooftop Bars in Queens, From Long Island City to Flushing and Rockaway"
+  }
+ ],
+ "expired": [
+  "12 Christmas Things to Do in NYC This Week, From El Barrio to the Bronx",
+  "12 Money Moves to Make Before Year End 2026"
+ ],
+ "skip_weekdays": [
+  2
+ ]
+}

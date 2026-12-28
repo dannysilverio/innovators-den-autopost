@@ -9,13 +9,14 @@ originals.json remembers which stories were handled, so nothing ever posts twice
 already had a hand-made carousel (same title in manual/queue, manual/done or posted.json) are
 skipped and marked handled.
 """
-import json, os, re, pathlib, datetime as dt, urllib.request, urllib.parse
+import json, os, re, time, pathlib, datetime as dt, urllib.request, urllib.parse
 from zoneinfo import ZoneInfo
 import pick as P
 
 ET = ZoneInfo("America/New_York")
 SITE = os.environ.get("DEN_SITE", "https://theinnovatorsden.net").rstrip("/")
 SEEN = P.ROOT / "originals.json"
+BATCH = P.ROOT / "daily_batch.json"   # stories whose carousels go out one a day, in order
 LOOKBACK_DAYS = int(os.environ.get("ORIGINALS_LOOKBACK_DAYS") or 7)
 SOURCE = "The Innovators Den"
 
@@ -76,19 +77,59 @@ def list_window(now):
     return now.weekday() == 2 and (now.hour, now.minute) >= (8, 30) and now.hour < 12
 
 
+def fetch_one(aid, tries=3):
+    for n in range(tries):
+        try: return P.get(f"{SITE}/api/articles/{aid}")
+        except Exception:
+            if n == tries - 1: raise
+            time.sleep(10 * (n + 1))
+
+
+def next_in_batch(state, made, now, now_et, say=print):
+    """The day's carousel from daily_batch.json: (story or None, ids still waiting). One a day, in the file's order."""
+    batch = P.load(BATCH, {}) or {}
+    if batch.get("paused"):
+        return None, {s["id"] for s in batch.get("stories", []) if s["id"] not in state["seen"]}
+    left = [s for s in batch.get("stories", []) if s["id"] not in state["seen"] and norm(s["title"]) not in made]
+    ids = {s["id"] for s in left}
+    if not left:
+        return None, ids
+    if now_et.weekday() in batch.get("skip_weekdays", []):
+        say(f"{len(left)} batch carousel(s) waiting: no batch post today")
+        return None, ids
+    if state.get("batch_day") == now_et.date().isoformat():
+        say(f"{len(left)} batch carousel(s) waiting: one posts a day")
+        return None, ids
+    for s in left:
+        try: a = fetch_one(s["id"])
+        except Exception as e:
+            say(f"batch story '{s['title']}' could not be loaded: {e}"); continue
+        at = live_at(a)
+        body = P.clean(a.get("content") or "")
+        if a.get("status") not in (None, "approved") or not at or at > now or len(body) < 600:
+            say(f"batch story '{s['title']}' is not live yet, trying the next one"); continue
+        return {**a, "title": P.clean(a["title"]), "body": body[:14000], "_kind": "batch"}, ids
+    return None, ids
+
+
 def next_original(say=print):
     """Next live Den original that still needs a carousel. Returns (story, seen_state).
     Order: the weekly evergreen list when its Wednesday slot is open, then regular stories (oldest first),
-    then one artist explainer a day."""
+    then the day's carousel from daily_batch.json, then one artist explainer a day. While the batch has stories
+    left, the weekly list slot waits so two lists never land on the same day."""
     state = load_seen()
     seen = state.setdefault("seen", {})
     made = already_made()
     now = dt.datetime.now(dt.timezone.utc)
     now_et = dt.datetime.now(ET)
+    batch_story, batch_ids = next_in_batch(state, made, now, now_et, say)
+    expired = {norm(x) for x in (P.load(BATCH, {}) or {}).get("expired", [])}
     todo = {"list": [], "story": [], "artist": []}
     for a in fetch():
         if a.get("sourceName") != SOURCE or a.get("status") not in (None, "approved") or a["id"] in seen:
             continue
+        if a["id"] in batch_ids or norm(a["title"]) in expired:
+            continue   # in the daily batch, or its date has passed
         kind = kind_of(a)
         at = live_at(a)
         if not at or at > now or (kind == "story" and (now - at).days >= LOOKBACK_DAYS):
@@ -103,12 +144,14 @@ def next_original(say=print):
             continue
         todo[kind].append((at, {**a, "title": P.clean(a["title"]), "body": body[:14000], "_kind": kind}))
     for k in todo: todo[k].sort(key=lambda x: x[0])
-    if todo["list"]:
+    if todo["list"] and not batch_ids:
         if list_window(now_et) and state.get("evergreen_week") != week_of(now_et):
             return todo["list"][0][1], state
         say(f"{len(todo['list'])} evergreen list(s) waiting: one posts each Wednesday at 8:30am ET")
     if todo["story"]:
         return todo["story"][0][1], state
+    if batch_story:
+        return batch_story, state
     if todo["artist"]:
         if state.get("artist_day") != now_et.date().isoformat():
             return todo["artist"][0][1], state
@@ -234,6 +277,7 @@ def mark(state, story, how):
     state.setdefault("seen", {})[story["id"]] = {"title": story["title"], "how": how,
                                                  "at": now.isoformat(timespec="minutes")}
     if story.get("_kind") == "list": state["evergreen_week"] = week_of(now)
+    if story.get("_kind") == "batch": state["batch_day"] = now.date().isoformat()
     if story.get("_kind") == "artist": state["artist_day"] = now.date().isoformat()
     return state
 
