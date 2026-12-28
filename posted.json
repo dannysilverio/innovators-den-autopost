@@ -8043,5 +8043,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-28",
+  "posted_at": "2026-12-28T11:06-05:00",
+  "mode": "trending",
+  "run_id": "20261228-1603-52331814301",
+  "story_id": "97cb3664-f272-4435-a4a8-5c6f3d269b37",
+  "topic": "Culture",
+  "title": "Noted scholar explains why celebrating Kwanzaa can be good for your mental health",
+  "source": "The Grio",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17894495985478020"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18134232773310067"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18125736452596194",
+     "18110391581371725"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Ae2P1RSwCDXljdQSbdVpslg\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18392107453240429"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "VDtYuhXzHYA",
+    "privacy": "public"
+   }
+  }
  }
 ]
