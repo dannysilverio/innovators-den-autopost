@@ -14,7 +14,7 @@ ET = ZoneInfo("America/New_York")
 
 # Monday=0 ... Sunday=6
 STYLE_BY_DAY = {0: "breaking", 1: "newspaper", 2: "classic", 3: "tabloid", 4: "magazine", 5: "duotone", 6: "broadcast"}
-NEEDS_PHOTO = {"breaking", "tabloid", "magazine", "duotone", "broadcast"}
+NEEDS_PHOTO = {"signage", "breaking", "tabloid", "magazine", "duotone", "broadcast"}
 
 TOPIC_COLORS = {
     "Innovation": "#FFE600", "Business Growth": "#3DDC97", "Finance": "#3DDC97", "Culture": "#FF4D7E",
@@ -243,5 +243,29 @@ def broadcast(post):
 <div class='foot'><span>{esc(c['credit'])}</span><span class='sw'>SWIPE &rarr;</span></div></div>""")
 
 
-COVERS = {"breaking": breaking, "newspaper": newspaper, "tabloid": tabloid,
+# ---------------------------------------------------------------- 7. SIGNAGE (stories whose photo already carries words)
+def signage(post):
+    """The photo has its own sign or lettering in it, so the headline sits under the picture, never on top of it."""
+    c = ctx(post)
+    css = """
+.t{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(circle at 100% 0%,rgba(255,77,126,.30),transparent 45%),radial-gradient(circle at 0% 100%,rgba(255,230,0,.16),transparent 50%),#000}
+.top{height:120px;padding:0 56px;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:14px;color:#fff;font-family:Inter;font-weight:900;font-size:26px;letter-spacing:.08em;line-height:1.05}.brand img{height:86px}
+.chip{font-family:Inter;font-weight:900;font-size:22px;letter-spacing:.14em;padding:10px 20px;border-radius:999px;text-transform:uppercase;color:#000}
+.pic{width:1080px;height:796px;overflow:hidden;border-top:8px solid;border-bottom:8px solid}.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.box{padding:14px 56px 0;height:356px;display:flex;flex-direction:column;justify-content:center}
+.k{align-self:flex-start;background:#FF4D7E;color:#000;font-family:Inter;font-weight:900;font-size:24px;letter-spacing:.14em;padding:8px 16px;margin:-46px 0 16px;text-transform:uppercase;position:relative}
+h1{font-family:Anton;font-weight:400;line-height:1.14;color:#fff;text-transform:uppercase}
+h1 em{font-style:normal;background:#FFE600;color:#000;padding:0 12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.d{font-family:Inter;font-weight:600;font-size:29px;line-height:1.32;color:#ddd;margin-top:14px}
+.foot{position:absolute;left:56px;right:56px;bottom:34px;display:flex;justify-content:space-between;align-items:center;font-family:Inter;font-weight:600;font-size:17px;color:#aaa}
+.sw{background:#FFE600;color:#000;padding:13px 26px;border-radius:999px;font-weight:900;font-size:20px;letter-spacing:.1em}"""
+    fs = fit(c["hook"], [(24, 108), (34, 92), (44, 80), (56, 70), (99, 60)])
+    return doc(css, f"""<div class='t'><div class='top'><div class='brand'><img src='{BULB}'><span>THE INNOVATORS<br>DEN</span></div><span class='chip' style='background:{c['color']}'>{esc(c['topic'])}</span></div>
+<div class='pic' style='border-color:{c['color']}'><img src='{c['img']}' style='object-position:50% 30%'></div>
+<div class='box'><span class='k'>{esc(c['kicker'])}</span><h1 style='font-size:{fs}px'>{mark(c['hook'])}</h1><div class='d'>{plain(c['dek'])}</div></div>
+<div class='foot'><span>{esc(c['credit'])}</span><span class='sw'>SWIPE &rarr;</span></div></div>""")
+
+
+COVERS = {"signage": signage, "breaking": breaking, "newspaper": newspaper, "tabloid": tabloid,
           "magazine": magazine, "duotone": duotone, "broadcast": broadcast}

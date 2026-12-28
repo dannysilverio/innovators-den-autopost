@@ -238,6 +238,8 @@ def story_photo(story, dest):
     """The story's own featured image from the site, used on the cover."""
     img = story.get("imageUrl")
     if not img: return None
+    if story.get("_kind") == "batch":   # the 4:3 crop frames the lettering in the photo
+        img = f"/api/assets/crops/{img.rsplit('/', 1)[-1].rsplit('.', 1)[0]}-4x3.jpg"
     url = img if img.startswith("http") else SITE + "/" + img.lstrip("/")
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "den-autopost/1.0"})
@@ -266,6 +268,7 @@ def build_post(story, out_dir, say=print):
         except Exception as e:
             say(f"photo lookup failed: {e}")
     if ph:
+        if story.get("_kind") == "batch": post["cover_style"] = "signage"
         ph["caption"] = copy.get("photo_caption") or ph["subject"]
         post["photo"] = ph
         say(f"cover photo: {ph['credit']}")
