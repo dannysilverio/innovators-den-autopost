@@ -8298,5 +8298,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-29",
+  "posted_at": "2026-12-29T15:06-05:00",
+  "mode": "trending",
+  "run_id": "20261229-2003-52602193134",
+  "story_id": "06b0e2a6-0d70-45f5-8526-c939c1446afe",
+  "topic": "Sports",
+  "title": "Why the Warriors cannot re-sign Draymond Green amid Anthony Davis trade",
+  "source": "Sporting News",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18124201166277292"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18139006093706803"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17927109540542559",
+     "18126306110281752"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AvG7fyf-8PpYeq-Dd_IrlNQ\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18115537145461290"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "3z-jdrUTJZY",
+    "privacy": "public"
+   }
+  }
  }
 ]
