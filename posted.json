@@ -8340,5 +8340,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "posted_at": "2026-12-30T09:06-05:00",
+  "mode": "trending",
+  "run_id": "20261230-1403-52765184219",
+  "story_id": "22280069-2519-4d63-b385-c2810ee18ce2",
+  "topic": "Sports",
+  "title": "Doncic returns in style with NBA-leading 11th 40-point game as Lakers roll",
+  "source": "ESPN",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18104385221199945"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18081739034759393"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17882759919636274",
+     "18171342520492539"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AUBu3s5dCqdSvKpg1aNLKiz\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18055315466828983"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "3WiC9C9H_t0",
+    "privacy": "public"
+   }
+  }
  }
 ]
