@@ -8382,5 +8382,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2026-12-30",
+  "posted_at": "2026-12-30T17:07-05:00",
+  "mode": "trending",
+  "run_id": "20261230-2204-52848624479",
+  "story_id": "b5041133-8d53-482a-bc20-3866d5b03530",
+  "topic": "Art",
+  "title": "\u2018Dune: Part Three\u2019 Hits $400M Globally at Faster Pace Than Second Movie",
+  "source": "Hollywood Reporter",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17869089546695002"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18133494169863861"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "17878384203640393",
+     "17907962157674201"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AbHhFKrvjvrA61eiHrBTZ6L\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18170635432497435"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "GMrqi3YpYtU",
+    "privacy": "public"
+   }
+  }
  }
 ]
