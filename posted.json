@@ -8508,5 +8508,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2027-01-01",
+  "posted_at": "2027-01-01T09:06-05:00",
+  "mode": "original",
+  "run_id": "20270101-1404-53148608459",
+  "story_id": "den-original-b4a5a5ac-4737-5d01-a321-9f0b420130f9",
+  "topic": "Astrology",
+  "title": "The 2027 Full Moon Calendar: 12 Moons, 3 Mercury Retrogrades and What to Do With Them",
+  "source": "The Innovators Den",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "17925954246240312"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "17987010723170567"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18009648876041783",
+     "18112064201573130"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC_j4Nyqw02cy5AV39ODaFb\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "18082656917438432"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "RScyfnVLBe0",
+    "privacy": "public"
+   }
+  }
  }
 ]
