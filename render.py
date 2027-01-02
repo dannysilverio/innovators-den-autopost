@@ -91,7 +91,7 @@ def carousel(post):
     out.append(f"<div class='body cta'><img src='{FULL}'><h1>{mark(post['cta_line'],'em')}</h1>"
                f"<p class='q'>{esc(post['question'])}</p><div class='cmt'>COMMENT YOUR ANSWER &darr;</div><div class='acts'><span>SEND TO A FRIEND</span><span>FOLLOW</span></div>"
                f"<div class='fubu'>FOR US. BY US.</div></div>"
-               f"<div class='foot'><span>Full story: link in bio</span>{dots(n,n)}</div>")
+               f"<div class='foot'><span>Link in bio &middot; theinnovatorsden.net</span>{dots(n,n)}</div>")
     return out
 
 def single(post):

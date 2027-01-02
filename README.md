@@ -26,6 +26,8 @@ Each run checks theinnovatorsden.net for Den originals (bylined By The Innovator
 ### LinkedIn, Facebook, TikTok and Pinterest (added Dec 28, 2026)
 A daily scheduled task in Claude ("Den carousel cross-post", 1:14pm ET) runs `crosspost.py plan`, schedules what it lists in Metricool, and logs each one with `crosspost.py done`. `crosspost/log.json` is the record, so nothing goes out twice.
 
+**TikTok extras (Jan 2027):** TikTok posts get one more slide at the end (`assets/tiktok_follow.jpg`, made by `tiktok_follow.py`) and a follow line in the caption. The trend desk breaks ties in favor of New York stories.
+
 ## Scheduled Den originals (manual queue)
 Drop hand-written posts in `manual/queue/` as JSON (same shape as files in `manual/done/`) with a `post_at` time in ET, e.g. `"post_at": "2026-10-31T10:55:00-04:00"`. Each run posts the earliest due file (one per run) and moves it to `manual/done/`. While any queued post is still scheduled, the trend desk pauses, so only the queue posts. A single `manual/post.json` still goes out on the next run, ahead of the queue.
 
