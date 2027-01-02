@@ -18,6 +18,8 @@ START = dt.datetime(2026, 12, 28, 18, 0, tzinfo=ET)
 MAX_AGE_H = 50          # covers one missed day; older than that is stale
 MAX_PER_NETWORK = 3     # per daily run
 SLOT = {"linkedin": (13, 45), "facebook": (15, 10), "tiktok": (18, 5), "pinterest": (20, 15)}   # first post of the day
+TIKTOK_END = "assets/tiktok_follow.jpg"      # last slide on TikTok only: follow the Den, sign up at /join
+TIKTOK_FOLLOW = "Follow for more New York stories."
 GAP_MIN = 65            # between two posts on the same network
 BOARDS = {"Food & Wine": "871094821616248272", "Food": "871094821616248272", "Dining": "871094821616248272",
           "Culture": "871094821616248275", "Travel": "871094821616248274", "Astrology": "871094821616248276",
@@ -29,6 +31,14 @@ BOARDS = {"Food & Wine": "871094821616248272", "Food": "871094821616248272", "Di
 
 def load(p, d): return json.loads(p.read_text()) if p.exists() else d
 def clean(t): return re.sub(r"\s*[\u2014\u2013]\s*", ", ", (t or "").replace("*", "")).strip()
+
+
+def with_follow(caption):
+    """Puts the follow line after the question and before the hashtags."""
+    if "follow" in caption.lower(): return caption
+    i = caption.find("#")
+    body, tags = (caption, "") if i < 0 else (caption[:i].rstrip(), caption[i:])
+    return f"{body} {TIKTOK_FOLLOW} {tags}".strip()
 
 
 def due(now):
@@ -73,7 +83,10 @@ def plan(now=None):
             elif net == "facebook":
                 info["text"] = clean(post["caption_facebook"]); info["facebookData"] = {"type": "POST"}
             elif net == "tiktok":
-                info["text"] = clean((pc.get("tiktok") or {}).get("caption") or post.get("caption_tiktok") or post["caption_reel"])
+                info["text"] = with_follow(clean((pc.get("tiktok") or {}).get("caption") or post.get("caption_tiktok") or post["caption_reel"]))
+                if (ROOT / TIKTOK_END).exists():
+                    info["media"] = media + [RAW + TIKTOK_END]
+                    info["mediaAltText"] = alt + ["Follow @theinnovatorsden on TikTok. Sign up free at theinnovatorsden.net/join"]
                 info["tiktokData"] = {"privacyOption": "PUBLIC_TO_EVERYONE", "title": re.sub(r"\s+\S*$", "", title[:90]) if len(title) > 90 else title,
                                       "autoAddMusic": True, "photoCoverIndex": 0}
             else:

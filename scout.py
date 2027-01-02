@@ -70,6 +70,7 @@ Stories the Den already posted recently (never pick these or the same event agai
 Rules:
 - The story MUST fit one of the Den's topics. Skip partisan politics, crime, deaths, disasters, gossip, and product sales or deals.
 - Strongly prefer a candidate from the Den feed (return its id). Only if a clearly bigger trending story in the Den's topics is missing from the feed, return the URL of one solid, full news article about it (a major outlet, not a video or social post).
+- New York first: when two stories are trending about equally, pick the one rooted in New York City, above all Harlem, Uptown, the Bronx or Dominican and Latino New York, and about culture, food, neighborhoods or the people in them. Those are the carousels our TikTok audience watches most. Never raise a score just because a story is local.
 - "score" is how hard it is trending right now, 1 to 10. 8+ means widely covered by multiple major outlets in the last 24h and showing up in trending searches. 10 means the story is dominating right now: a top trending search nationally, covered by most major outlets, and exploding on social in the last 12 hours (the kind of story everyone is talking about today). Be strict: most hours nothing is an 8, and a 10 happens only a few times a month.
 - Always return your best pick even if the score is low.
 
