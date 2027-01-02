@@ -8634,5 +8634,47 @@
     "privacy": "public"
    }
   }
+ },
+ {
+  "date": "2027-01-02",
+  "posted_at": "2027-01-02T13:06-05:00",
+  "mode": "trending",
+  "run_id": "20270102-1803-53335819750",
+  "story_id": "e9abcfa2-9cd7-4e2c-a2c4-a765fcc25a79",
+  "topic": "Finance",
+  "title": "Tesla exceeds half-million quarterly deliveries for the first time",
+  "source": "Business Insider Personal Finance",
+  "writer": "claude",
+  "dry_run": false,
+  "results": {
+   "instagram": {
+    "ok": true,
+    "id": "18123367819789919"
+   },
+   "instagram_comment": {
+    "ok": true,
+    "id": "18104051456664355"
+   },
+   "instagram_stories": {
+    "ok": true,
+    "ids": [
+     "18032723897704057",
+     "17983591965189565"
+    ]
+   },
+   "facebook": {
+    "ok": false,
+    "error": "POST https://graph.facebook.com/v21.0/562658440270920/photos -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A5PrGgcMQEPoCOsVSt4Ooew\"}}"
+   },
+   "threads": {
+    "ok": true,
+    "id": "17923392252259174"
+   },
+   "youtube": {
+    "ok": true,
+    "id": "jCqbDY-HwzA",
+    "privacy": "public"
+   }
+  }
  }
 ]
